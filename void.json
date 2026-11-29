@@ -1,6 +1,23 @@
 {
- "exported": "2026-11-28",
+ "exported": "2026-11-29",
  "tracks": [
+  {
+   "title": "Don't Laugh",
+   "artist": "Josh Wink, Argy, Goom Gum",
+   "genre": "melodic-techno",
+   "tier": "daily",
+   "dateAdded": "2026-11-29",
+   "source": "Beatport Melodic House & Techno Top 100 (#16, via BeatTracker, 28.11.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Josh Wink und Argy mit dunklem, treibendem Techno-Banger.",
+   "noteEn": "Josh Wink and Argy team up for a dark, driving techno banger.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#16, via BeatTracker, 28.11.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
   {
    "title": "Keep Me Up",
    "artist": "KREAM, BJOERN",
