@@ -1,6 +1,57 @@
 {
- "exported": "2026-11-28",
+ "exported": "2026-11-29",
  "tracks": [
+  {
+   "title": "Get Some Lovin'",
+   "artist": "Alaia & Gallo",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-11-29",
+   "source": "Beatport House Top 100 (#26, via BeatTracker, 28.11.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "Französischer Funky-House-Vibe von Alaia & Gallo, frisch in den Top 30.",
+   "noteEn": "French funky house vibe from Alaia & Gallo, fresh in the top 30.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#26, via BeatTracker, 28.11.)",
+     "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Shake The Room",
+   "artist": "Ape Drums, Bun Xapa",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-11-29",
+   "source": "Beatport Afro House Top 100 (#13, via BeatTracker, 28.11.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Treibender Afro-House-Banger von Ape Drums und Bun Xapa.",
+   "noteEn": "Driving afro house banger from Ape Drums and Bun Xapa.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#13, via BeatTracker, 28.11.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Pa'l Monte",
+   "artist": "Flagrant Drvms",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-11-29",
+   "source": "Beatport Latin Electronic Top 100 (#3, via BeatTracker, 27.11.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Perkussiver Afro-Latin-Groove von Flagrant Drvms, ganz oben in Latin.",
+   "noteEn": "Percussive Afro-Latin groove from Flagrant Drvms, right near the top of Latin.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#3, via BeatTracker, 27.11.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
   {
    "title": "Vortex",
    "artist": "Bailey Gray",
@@ -1900,7 +1951,7 @@
    "source": "Beatport Melodic House & Techno Top 100",
    "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
    "note": "Brunello gleich zweimal in den Top 10.",
-   "noteEn": "Brunello twice in the top 10."
+   "noteEn": "Brunello scores twice in the top 10."
   },
   {
    "title": "The 11th Hour",
@@ -1939,7 +1990,7 @@
    "source": "Beatport Melodic House & Techno Top 100",
    "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
    "note": "Melodic House von einem Act, der gerade hochkommt.",
-   "noteEn": "Melodic house from an act on the way up."
+   "noteEn": "Melodic house from an act on the rise."
   },
   {
    "title": "Hey Everybody (Extended Mix)",
@@ -1990,7 +2041,7 @@
    "source": "Beatport House Top 100",
    "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
    "note": "Defected-Remix mit viel Liebe in den Sets.",
-   "noteEn": "A Defected remix that DJs love right now."
+   "noteEn": "A Defected remix getting a lot of love in sets."
   },
   {
    "title": "Funky Feeling (Extended Mix)",
