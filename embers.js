@@ -140,3 +140,7 @@ addEventListener('scroll',onScroll,{passive:true});onScroll();
     if(e.isIntersecting){vid.preload='auto';vid.play().catch(()=>{});}else if(vid.isConnected)vid.pause();
   }},{threshold:.25}).observe(vid);
 })();
+
+// Floating tickets pill: shows once the hero ticket button has scrolled out of view
+(()=>{const fab=document.getElementById('tixfab'),hero=document.querySelector('#ignite .tix');if(!fab||!hero||!('IntersectionObserver' in window)){if(fab)fab.classList.add('on');return}
+new IntersectionObserver(([e])=>fab.classList.toggle('on',!e.isIntersecting&&e.boundingClientRect.top<0),{threshold:0}).observe(hero)})();
