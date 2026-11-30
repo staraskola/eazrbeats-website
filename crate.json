@@ -1,6 +1,57 @@
 {
- "exported": "2026-11-29",
+ "exported": "2026-11-30",
  "tracks": [
+  {
+   "title": "AYAYAYA",
+   "artist": "Alexander Zabbi, Dj Andres Galvis",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-11-30",
+   "source": "Beatport Latin Electronic Top 100 (#13, via BeatTracker, 27.11.)",
+   "sourceUrl": "https://beattracker.com/categories/latin-electronic/111",
+   "note": "Perkussiver Latin-Banger, frisch in den Top 15.",
+   "noteEn": "Percussive Latin banger, fresh in the top fifteen.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#13, via BeatTracker, 27.11.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
+    }
+   ]
+  },
+  {
+   "title": "A Special Groove (Let's Groove)",
+   "artist": "George Morel, Job De Jong",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-11-30",
+   "source": "Beatport House Top 100 (#15, via BeatTracker, 28.11.)",
+   "sourceUrl": "https://beattracker.com/categories/house/5",
+   "note": "Frischer House-Groove, gerade erst drei Tage alt.",
+   "noteEn": "Fresh house groove, barely three days old.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#15, via BeatTracker, 28.11.)",
+     "sourceUrl": "https://beattracker.com/categories/house/5"
+    }
+   ]
+  },
+  {
+   "title": "Do Mar",
+   "artist": "Santarini, Amerjo, Tecer Haslıel",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-11-30",
+   "source": "Beatport Afro House Top 100 (#12, via BeatTracker, 29.11.)",
+   "sourceUrl": "https://beattracker.com/categories/afro-house/89",
+   "note": "Treibender Afro-Groove, frisch in den Top 15.",
+   "noteEn": "Driving afro groove, fresh in the top fifteen.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#12, via BeatTracker, 29.11.)",
+     "sourceUrl": "https://beattracker.com/categories/afro-house/89"
+    }
+   ]
+  },
   {
    "title": "Get Some Lovin'",
    "artist": "Alaia & Gallo",
