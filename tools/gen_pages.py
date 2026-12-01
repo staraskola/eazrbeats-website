@@ -19,6 +19,7 @@ SPOTIFY = 'https://open.spotify.com/playlist/4KcjtXLWTB6lq4JP8tt04K'  # The Crat
 SPOTIFY_VOID = 'https://open.spotify.com/playlist/4YOP1Gd9jrWMfuIGG2Y8Sl'  # THE VOID playlist
 TIKTOK = 'https://www.tiktok.com/@eazrbeats'  # profile URL, goes into the search-engine profile list once set
 TWITCH = 'https://www.twitch.tv/eazrbeats'  # EMBERS live streams
+EVENTBRITE = 'https://www.eventbrite.com/e/embers-001-all-things-house-munich-tickets-2004794402024'  # EMBERS 001 tickets (live since 01.12.2026)
 YOUTUBE = 'https://www.youtube.com/@eazrbeats'  # Road to Live videos + Shorts
 INSTA_EMBERS = 'https://www.instagram.com/eazrembers/'
 INSTA_LAURA = 'https://www.instagram.com/laurajanevucak/'
@@ -100,7 +101,7 @@ EVENT_SCHEMA = '''<script type="application/ld+json">
   "@context": "https://schema.org",
   "@type": "MusicEvent",
   "name": "EMBERS 001 · All Things House",
-  "description": "EMBERS by EAZr: hosted live DJ session, all things house. Doors 20:00, live on Twitch from 21:30. Secret location in Munich, exact address for guests only. Tickets presale only via Eventbrite, link drops 01.12.2026.",
+  "description": "EMBERS by EAZr: hosted live DJ session, all things house. Doors 20:00, live on Twitch from 21:30. Secret location in Munich, exact address for guests only. Tickets presale only via Eventbrite.",
   "url": "https://eazrbeats.de/embers",
   "image": "https://eazrbeats.de/embers-001-poster.jpg",
   "startDate": "2027-02-06T20:00:00+01:00",
@@ -114,8 +115,8 @@ EVENT_SCHEMA = '''<script type="application/ld+json">
   "organizer": {"@type": "MusicGroup", "name": "EAZr Beats Collective", "url": "https://eazrbeats.de/"},
   "performer": [{"@type": "Person", "name": "NMB"}, {"@type": "Person", "name": "WIVI"}],
   "offers": [
-    {"@type": "Offer", "name": "EMBERS · Entry", "price": "15", "priceCurrency": "EUR", "validFrom": "2026-12-01", "url": "https://eazrbeats.de/embers"},
-    {"@type": "Offer", "name": "EMBERS + FUEL", "price": "45", "priceCurrency": "EUR", "validFrom": "2026-12-01", "url": "https://eazrbeats.de/embers"}
+    {"@type": "Offer", "name": "EMBERS · Entry", "price": "15", "priceCurrency": "EUR", "validFrom": "2026-12-01T00:00:00+01:00", "availability": "https://schema.org/InStock", "url": "''' + EVENTBRITE + '''"},
+    {"@type": "Offer", "name": "EMBERS + FUEL", "price": "45", "priceCurrency": "EUR", "validFrom": "2026-12-01T00:00:00+01:00", "availability": "https://schema.org/InStock", "url": "''' + EVENTBRITE + '''"}
   ]
 }
 </script>
@@ -317,8 +318,8 @@ start = f'''<section class="hero" id="top">
       <p data-i18n="embersHomeText"></p>
       <p data-i18n="eventMore"></p>
       <div class="cta-row" style="justify-content:flex-start">
-        <a class="btn" href="embers" data-i18n="embersBtn">Zu EMBERS →</a>
-        <a class="btn ghost" href="#join" data-i18n="embersNewsBtn">Newsletter</a>
+        <a class="btn" href="{EVENTBRITE}" target="_blank" rel="noopener" data-i18n="ticketsBtn">Tickets ↗</a>
+        <a class="btn ghost" href="embers" data-i18n="embersBtn">Zu EMBERS →</a>
       </div>
     </div>
   </div>
@@ -428,7 +429,7 @@ def crew(n, name, role_key, role, bio_key, bio, alias='', insta='', extra='', ph
 
 # Story chapters (texts in site.js: st*). The log below grows with every milestone (Noah 15.11.2026):
 # add a new line to STORY_LOG (date, i18n key) and the texts in site.js, newest at the bottom.
-STORY_LOG = [('2026', 'log1'), ('2026-10', 'log2'), ('2026-10-31', 'log3'), ('2026-11-01', 'log4'), ('2026-11', 'log5')]
+STORY_LOG = [('2026', 'log1'), ('2026-10', 'log2'), ('2026-10-31', 'log3'), ('2026-11-01', 'log4'), ('2026-11', 'log5'), ('2026-12-01', 'log6')]
 STORY_NEXT = ('2027-02-06', 'logNext')  # the upcoming milestone, shown with a blinking cursor
 def story_ch(n, extra='', k=None):
     k = k or n  # text key in site.js; chapter text stP4 'who we are' now lives on the crew cards
@@ -721,6 +722,7 @@ embers = f'''<canvas id="world" aria-hidden="true"></canvas>
     <div class="next"><span>SESSION<b>001</b></span><span><i data-i18n="emDate">DATUM</i><b data-i18n="emDateVal">{EMBERS_DATE}</b></span><span><i data-i18n="emVenue">ORT</i><b>{EMBERS_VENUE}</b></span></div>
     <span class="where" data-i18n="emWhere">SECRET LOCATION · 80337 MÜNCHEN · ADRESSE NUR FÜR GÄSTE</span>
     <span class="cap" data-i18n="emCap">EIN RAUM. 100 LEUTE. EINE NACHT.</span>
+    <a class="tix" href="{EVENTBRITE}" target="_blank" rel="noopener"><b data-i18n="emTix">TICKETS SICHERN ↗</b><small data-i18n="emTixSub">AB 15 € · NUR VORVERKAUF · KEINE ABENDKASSE</small></a>
     {live_countdown}
     <span class="down" data-i18n="emDown">↓ SCROLL</span>
   </section>
@@ -734,7 +736,7 @@ embers = f'''<canvas id="world" aria-hidden="true"></canvas>
       <li><b>STREAM</b> <span data-i18n="emStreamAt">21:30 AUF TWITCH</span></li>
       <li><b>NMB</b> · DJ &nbsp;·&nbsp; <b>WIVI</b> · HOST</li>
       <li><b>CAMERA ZONE</b> <span data-i18n="emCam">VOR DEN DECKS, 21:30 BIS 23:00</span></li>
-      <li><b>TICKETS</b> <span data-i18n="emPresale">NUR VORVERKAUF ÜBER EVENTBRITE, LINK AM 01.12., KEINE ABENDKASSE</span></li>
+      <li><b>TICKETS</b> <span data-i18n="emPresale"><a href="{EVENTBRITE}" target="_blank" rel="noopener">NUR VORVERKAUF ÜBER EVENTBRITE ↗</a>, KEINE ABENDKASSE</span></li>
       <li><b>MAX. 100</b> <span data-i18n="emCapRoom">LEUTE IM RAUM. WEG IST WEG.</span></li>
     </ul>
     <p class="txt" data-i18n="emCamText"></p>
@@ -747,8 +749,9 @@ embers = f'''<canvas id="world" aria-hidden="true"></canvas>
     <div class="facts">
       <div><span>EMBERS · ENTRY</span><b>15 €</b></div>
       <div><span>EMBERS + FUEL</span><b>45 €</b></div>
-      <div><span>FUEL</span><b data-i18n="emFuel">Alle Drinks inklusive</b></div>
+      <div><span>FUEL</span><b data-i18n="emFuel">Longdrinks, Bier, Wein, Prosecco, Shots, Softdrinks</b></div>
     </div>
+    <a class="tix" href="{EVENTBRITE}" target="_blank" rel="noopener"><b data-i18n="emTix">TICKETS SICHERN ↗</b><small data-i18n="emTixSub">AB 15 € · NUR VORVERKAUF · KEINE ABENDKASSE</small></a>
   </section>
 
   <section class="layer" id="glow">
@@ -769,6 +772,7 @@ embers = f'''<canvas id="world" aria-hidden="true"></canvas>
     <p class="txt" data-i18n="emStream"></p>
     {news_form('embers')}
     <div class="cta">
+      <a class="ebtn main" href="{EVENTBRITE}" target="_blank" rel="noopener" data-i18n="emTicketsBtn">TICKETS ↗</a>
       <a class="ebtn" href="{TWITCH}" target="_blank" rel="noopener">▶ TWITCH ↗</a>
       <a class="ebtn" href="{INSTA}" target="_blank" rel="noopener">@EAZRBEATS ↗</a>
     </div>
@@ -779,6 +783,7 @@ embers = f'''<canvas id="world" aria-hidden="true"></canvas>
     <span class="fbox" data-i18n="emFoot"></span>
   </div>
 </div>
+<a class="emx-tix" id="tixfab" href="{EVENTBRITE}" target="_blank" rel="noopener" data-i18n="emTixFab">TICKETS ↗</a>
 <button class="emx-snd" id="snd" type="button" aria-pressed="false"><i aria-hidden="true"><b></b><b></b><b></b></i><span id="sndl">TAP FOR SOUND</span></button>
 '''
 
