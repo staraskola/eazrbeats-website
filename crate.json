@@ -1,6 +1,82 @@
 {
- "exported": "2026-11-30",
+ "exported": "2026-12-01",
  "tracks": [
+  {
+   "title": "Moto Wa Ndani",
+   "artist": "Hemel",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-01",
+   "source": "Beatport Afro House Top 100 (#14, via BeatTracker, 29.11.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Hemel wieder da: hypnotischer Afro-Groove zum Reinziehen.",
+   "noteEn": "Hemel's back: a hypnotic afro groove that pulls you in.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#14, via BeatTracker, 29.11.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Salsa Swing",
+   "artist": "INVT",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-01",
+   "source": "Beatport Latin Electronic Top 100 (#6, via BeatTracker, 30.11.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "INVT bringt Salsa-Percussion auf den Latin-House-Floor.",
+   "noteEn": "INVT brings salsa percussion straight to the Latin floor.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#6, via BeatTracker, 30.11.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "How He Works (feat. Nico Vega) (N-You-Up Remix)",
+   "artist": "Louie Vega, Nico Vega",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-01",
+   "source": "Beatport Afro House Top 100 (#17, via BeatTracker, 29.11.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Louie-Vega-Legende mit frischem Afro-House-Remix.",
+   "noteEn": "Deep house legend Louie Vega gets a fresh afro house remix.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#17, via BeatTracker, 29.11.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    },
+    {
+     "source": "RayGum (Remix-Release)",
+     "sourceUrl": "https://raygum.com/releases/MR58FZHB2qg7/how-he-works-remixes"
+    }
+   ]
+  },
+  {
+   "title": "Panteras",
+   "artist": "Reboot, Carloh",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-01",
+   "source": "Beatport House Top 100 (#23, via BeatTracker, 28.11.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "Treibender House-Groove, frisch in den Top 30.",
+   "noteEn": "Driving house groove, fresh in the top 30.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#23, via BeatTracker, 28.11.)",
+     "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    },
+    {
+     "source": "Traxsource (Titelseite)",
+     "sourceUrl": "https://www.traxsource.com/title/2661913/panteras"
+    }
+   ]
+  },
   {
    "title": "AYAYAYA",
    "artist": "Alexander Zabbi, Dj Andres Galvis",
