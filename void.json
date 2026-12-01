@@ -1,6 +1,48 @@
 {
- "exported": "2026-11-29",
+ "exported": "2026-12-01",
  "tracks": [
+  {
+   "title": "The Portal",
+   "artist": "Charlotte de Witte, Avalon, GMS",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-01",
+   "source": "Techno Airlines Top 5 der Woche (#1)",
+   "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week",
+   "note": "Langer KNTXT-Trip, bei dem Techno auf Psytrance-Energie trifft.",
+   "noteEn": "Epic KNTXT journey where driving techno collides with psy energy.",
+   "confirmations": [
+    {
+     "source": "Techno Airlines Top 5 Techno Tracks of the Week (23.–29.11.)",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    },
+    {
+     "source": "EDMTunes – The Portal EP (KNTXT036)",
+     "sourceUrl": "https://www.edmtunes.com/2026/11/27/charlotte-de-witte-avalon-gms-the-portal/"
+    }
+   ]
+  },
+  {
+   "title": "Sempre Sei",
+   "artist": "Kevin de Vries, Cyantist",
+   "genre": "melodic-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-01",
+   "source": "Techno Airlines Top 5 der Woche (#4)",
+   "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week",
+   "note": "Tomorrowland-ID mit hypnotischen Arps und dunklem Druck.",
+   "noteEn": "Tomorrowland ID turned weapon: hypnotic arps, dark pressure.",
+   "confirmations": [
+    {
+     "source": "Techno Airlines Top 5 Techno Tracks of the Week (23.–29.11.)",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    },
+    {
+     "source": "EDMTunes – Sempre Sei (Siona)",
+     "sourceUrl": "https://www.edmtunes.com/2026/11/30/kevin-de-vries-cyantist-sempre-sei/"
+    }
+   ]
+  },
   {
    "title": "Don't Laugh",
    "artist": "Josh Wink, Argy, Goom Gum",
