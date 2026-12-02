@@ -1,6 +1,48 @@
 {
- "exported": "2026-12-01",
+ "exported": "2026-12-02",
  "tracks": [
+  {
+   "title": "Dunkelheit (Extended Mix)",
+   "artist": "POLTERGST",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-02",
+   "source": "Techno Airlines Top 5 der Woche 23.–29.11. (#3)",
+   "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week",
+   "note": "Düster, schnell und kompromisslos – Neo-Rave-Hammer aus dem Dunkeln.",
+   "noteEn": "Dark, fast and relentless – a neo-rave hammer straight out of the shadows.",
+   "confirmations": [
+    {
+     "source": "Techno Airlines Top 5 der Woche 23.–29.11. (#3)",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    },
+    {
+     "source": "Beatport Hard Techno Top 100 (ZWART, VÖ 20.11.)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Paradise (Extended Mix)",
+   "artist": "Korolova, Clér Letiv",
+   "genre": "melodic-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-02",
+   "source": "Techno Airlines Top 5 der Woche 23.–29.11. (#5)",
+   "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week",
+   "note": "Weite Synths, warme Stimme und ein treibender Kick für die großen Momente.",
+   "noteEn": "Wide synths, a warm vocal and a driving kick built for the big moments.",
+   "confirmations": [
+    {
+     "source": "Techno Airlines Top 5 der Woche 23.–29.11. (#5)",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    },
+    {
+     "source": "1001Tracklists (Captive Soul CS034, gespielt u. a. Tomorrowland & EDC)",
+     "sourceUrl": "https://www.1001tracklists.com/tracklist/1tg730n9/korolova-sektor6d-warsaw-poland-2026-10-17.html"
+    }
+   ]
+  },
   {
    "title": "The Portal",
    "artist": "Charlotte de Witte, Avalon, GMS",
