@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-01",
+ "exported": "2026-12-02",
  "tracks": [
+  {
+   "title": "What's That Sound",
+   "artist": "Ajna (BE), abrahamblue",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-02",
+   "source": "Beatport Melodic House & Techno Top 100 (#4, via BeatTracker, 01.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Warmer Melodic-House-Groove, schon auf Platz 4 der Charts.",
+   "noteEn": "Warm melodic house groove, already at number four in the charts.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#4, via BeatTracker, 01.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "You're In My System (Dennis Quin Remix)",
+   "artist": "Kerri Chandler, Jerome Sydenham, Troy Denari, Dennis Quin",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-02",
+   "source": "Beatport House Top 100 (#15, via BeatTracker, 01.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "Deep-House-Ikone Kerri Chandler, neu geremixt von Dennis Quin.",
+   "noteEn": "Deep house icon Kerri Chandler, freshly remixed by Dennis Quin.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#15, via BeatTracker, 01.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Madinat",
+   "artist": "Redoxx",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-02",
+   "source": "Beatport Afro House Top 100 (#21, via BeatTracker, 01.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Treibender Afro-Groove von Redoxx, frisch in den Top 25.",
+   "noteEn": "Driving afro groove from Redoxx, fresh in the top 25.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#21, via BeatTracker, 01.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
   {
    "title": "Moto Wa Ndani",
    "artist": "Hemel",
