@@ -1,6 +1,31 @@
 {
- "exported": "2026-12-02",
+ "exported": "2026-12-03",
  "tracks": [
+  {
+   "title": "In Silence (2026 Mix)",
+   "artist": "Amelie Lens",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-03",
+   "source": "Stupid Dope – Amelie Lens 'In Silence 2026' (New Single)",
+   "sourceUrl": "https://stupiddope.com/2026/11/amelie-lens-rebuilds-her-drumcode-debut-on-in-silence-2026/",
+   "note": "Ihr Drumcode-Debüt neu gebaut: 140 BPM, hart nach vorn und kein bisschen gealtert.",
+   "noteEn": "Her Drumcode debut rebuilt at 140 BPM, still pure forward-driving pressure.",
+   "confirmations": [
+    {
+     "source": "Stupid Dope – New Single",
+     "sourceUrl": "https://stupiddope.com/2026/11/amelie-lens-rebuilds-her-drumcode-debut-on-in-silence-2026/"
+    },
+    {
+     "source": "Techno Station – 30 Years of Drumcode",
+     "sourceUrl": "https://technostation.tv/drumcode-celebrates-30-years-with-20-track-compilation-feat-amelie-lens-alan-fitzpatrick-jesper-dahlback-more/"
+    },
+    {
+     "source": "Beatport (Drumcode, Peak Time / Driving)",
+     "sourceUrl": "https://www.beatport.com/track/in-silence/31162264"
+    }
+   ]
+  },
   {
    "title": "Dunkelheit (Extended Mix)",
    "artist": "POLTERGST",
