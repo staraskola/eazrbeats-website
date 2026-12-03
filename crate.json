@@ -1,6 +1,31 @@
 {
- "exported": "2026-12-02",
+ "exported": "2026-12-03",
  "tracks": [
+  {
+   "title": "Hell Yea",
+   "artist": "AFROJACK, Parris Mitchell, Waxmaster",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-03",
+   "source": "EDMTunes",
+   "sourceUrl": "https://www.edmtunes.com/2026/11/27/afrojack-hell-yea/",
+   "note": "Afrojack reanimiert einen Chicago-House-Klassiker von 1995.",
+   "noteEn": "Afrojack reworks a 1995 Chicago house classic.",
+   "confirmations": [
+    {
+     "source": "EDMTunes",
+     "sourceUrl": "https://www.edmtunes.com/2026/11/27/afrojack-hell-yea/"
+    },
+    {
+     "source": "We Rave You",
+     "sourceUrl": "https://weraveyou.com/2026/11/afrojack-parris-mitchell-waxmaster-hell-yea/"
+    },
+    {
+     "source": "stupiddope.com",
+     "sourceUrl": "https://stupiddope.com/2026/11/afrojack-reworks-a-1995-chicago-house-classic-with-parris-mitchell-and-waxmaster-on-hell-yea/"
+    }
+   ]
+  },
   {
    "title": "What's That Sound",
    "artist": "Ajna (BE), abrahamblue",
