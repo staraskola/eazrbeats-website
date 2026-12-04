@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-03",
+ "exported": "2026-12-04",
  "tracks": [
+  {
+   "title": "Stay With Energy",
+   "artist": "Eran Hersh, ROYO, Vox (IL)",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-04",
+   "source": "Beatport Afro House Top 100 (#6, via BeatTracker, 03.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Energiegeladener Afro-Groove von Szene-Veteran Eran Hersh.",
+   "noteEn": "High-energy afro groove from scene veteran Eran Hersh.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#6, via BeatTracker, 03.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "On My Mind",
+   "artist": "Stefan Meser",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-04",
+   "source": "Beatport House Top 100 (#13, via BeatTracker, 03.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "Groovy House auf LTF Records, frisch in den Top 20.",
+   "noteEn": "Groovy house on LTF Records, fresh in the top twenty.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#13, via BeatTracker, 03.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Hold On",
+   "artist": "Taskforce, Prizefight, Trustee",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-04",
+   "source": "Beatport Latin Electronic Top 100 (#4, via BeatTracker, 03.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Perkussiver Latin-Banger, ganz oben in den Latin-Charts.",
+   "noteEn": "Percussive Latin banger, right near the top of the Latin charts.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#4, via BeatTracker, 03.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
   {
    "title": "Hell Yea",
    "artist": "AFROJACK, Parris Mitchell, Waxmaster",
