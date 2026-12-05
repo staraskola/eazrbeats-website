@@ -1,6 +1,74 @@
 {
- "exported": "2026-12-04",
+ "exported": "2026-12-05",
  "tracks": [
+  {
+   "title": "Cosmic Grid (Peak Mode Mix)",
+   "artist": "YellowHeads",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-05",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#5)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Rollender Peak-Time-Druck mit kantigen Synth-Stabs.",
+   "noteEn": "Rolling peak-time pressure with sharp synth stabs.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#5)",
+     "sourceUrl": "https://beattracker.com/categories/techno-peak-time-driving/6"
+    }
+   ]
+  },
+  {
+   "title": "Level Up",
+   "artist": "Rafael Cerato, Adam Sellouk",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-05",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#9)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Treibender Arcane-Banger, der stetig nach oben zieht.",
+   "noteEn": "Driving Arcane weapon that keeps building.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#9)",
+     "sourceUrl": "https://beattracker.com/categories/techno-peak-time-driving/6"
+    }
+   ]
+  },
+  {
+   "title": "DADDY",
+   "artist": "David Temessi, Sara Krin",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-05",
+   "source": "Beatport Hard Techno Top 100 (#2)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Harter Kick, freche Vocals, voll auf die Zwölf.",
+   "noteEn": "Pounding kicks, cheeky vocals, straight for the jugular.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#2)",
+     "sourceUrl": "https://beattracker.com/categories/hard-techno/2"
+    }
+   ]
+  },
+  {
+   "title": "Ryō",
+   "artist": "CVNSUMED",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-05",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#6)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100",
+   "note": "Dunkler, hypnotischer Loop mit tiefem Rumble.",
+   "noteEn": "Dark hypnotic loop with deep rumble underneath.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#6)",
+     "sourceUrl": "https://beattracker.com/categories/techno-raw-deep-hypnotic/92"
+    }
+   ]
+  },
   {
    "title": "Papi",
    "artist": "Kostyn",
