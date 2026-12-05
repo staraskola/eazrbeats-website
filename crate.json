@@ -1,6 +1,91 @@
 {
- "exported": "2026-12-04",
+ "exported": "2026-12-05",
  "tracks": [
+  {
+   "title": "Made of Fire",
+   "artist": "Alex Macondo, Solvān",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-05",
+   "source": "Beatport Melodic House & Techno Top 100 (#16, via BeatTracker, 03.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Treibender Melodic-House-Groove mit feurigem Titel.",
+   "noteEn": "Driving melodic house groove with a fiery title.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#16, via BeatTracker, 03.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Pleasures",
+   "artist": "FIRZA",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-05",
+   "source": "Beatport House Top 100 (#26, via BeatTracker, 03.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "Frischer House-Banger von FIRZA, neu in den Top 30.",
+   "noteEn": "Fresh house banger from FIRZA, new in the top 30.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#26, via BeatTracker, 03.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Empire",
+   "artist": "Gaia, eXotic",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-05",
+   "source": "Beatport Latin Electronic Top 100 (#11, via BeatTracker, 03.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Perkussiver Latin-Groove von Gaia und eXotic.",
+   "noteEn": "Percussive Latin groove from Gaia and eXotic.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#11, via BeatTracker, 03.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Right There",
+   "artist": "Steve Bug, G-Tech, Hannes Bieger",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-05",
+   "source": "Beatport Melodic House & Techno Top 100 (#26, via BeatTracker, 04.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Analog-warmer Melodic-House-Groove, steigt schnell.",
+   "noteEn": "Warm analog melodic house groove, climbing fast.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#26, via BeatTracker, 04.12.)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    }
+   ]
+  },
+  {
+   "title": "Epica",
+   "artist": "Wrigley, Badrops, NAJ (US)",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-05",
+   "source": "Beatport Afro House Top 100 (#9, via BeatTracker, 04.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Episch-treibender Afro-Groove von Wrigley & Badrops.",
+   "noteEn": "Epic, driving afro groove from Wrigley & Badrops.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#9, via BeatTracker, 04.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
   {
    "title": "Stay With Energy",
    "artist": "Eran Hersh, ROYO, Vox (IL)",
