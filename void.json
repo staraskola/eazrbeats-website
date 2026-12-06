@@ -1,6 +1,74 @@
 {
- "exported": "2026-12-05",
+ "exported": "2026-12-06",
  "tracks": [
+  {
+   "title": "Matrix 432",
+   "artist": "Paxtech",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-06",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#4, via BeatTracker, 05.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Treibender Peak-Time-Roller, frisch in den Top 5.",
+   "noteEn": "Driving peak-time roller, fresh in the top five.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#4, via BeatTracker, 05.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Burning Sky",
+   "artist": "Chlär",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-06",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#2, via BeatTracker, 05.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100",
+   "note": "Dunkler, hypnotischer Chlär-Track direkt hinter Force Majeure.",
+   "noteEn": "Dark, hypnotic Chlär cut sitting right behind Force Majeure.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#2, via BeatTracker, 05.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Nie Wieder (Club Mix)",
+   "artist": "In Verruf",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-06",
+   "source": "Beatport Hard Techno Top 100 (#10, via BeatTracker, 05.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Harter, deutscher Rave-Hammer mit Wucht.",
+   "noteEn": "Hard-hitting German rave hammer.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#10, via BeatTracker, 05.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Darkness",
+   "artist": "Joris Voorn, METODI, Mari Ferrari",
+   "genre": "melodic-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-06",
+   "source": "Beatport Melodic House & Techno Top 100 (#10, via BeatTracker, 05.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Joris Voorn dunkel und treibend, klarer Techno-Vibe.",
+   "noteEn": "Joris Voorn going dark and driving, proper techno energy.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#10, via BeatTracker, 05.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
   {
    "title": "Cosmic Grid (Peak Mode Mix)",
    "artist": "YellowHeads",
