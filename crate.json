@@ -1,6 +1,91 @@
 {
- "exported": "2026-12-05",
+ "exported": "2026-12-06",
  "tracks": [
+  {
+   "title": "Interstellar [Cornfield Chase]",
+   "artist": "Kryder",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-06",
+   "source": "Beatport Melodic House & Techno Top 100 (#8, via BeatTracker, 05.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Kryders Hymne über Hans Zimmers Interstellar-Thema.",
+   "noteEn": "Kryder's anthem built on Hans Zimmer's Interstellar theme.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#8, via BeatTracker, 05.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Tik Tak",
+   "artist": "Max Pavlov",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-06",
+   "source": "Beatport Afro House Top 100 (#15, via BeatTracker, 04.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Perkussiver Afro-Groove von Max Pavlov, frisch in den Top 15.",
+   "noteEn": "Percussive afro groove from Max Pavlov, fresh in the top fifteen.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#15, via BeatTracker, 04.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Flexion",
+   "artist": "Rampa, AN21, Samm (BE)",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-06",
+   "source": "Beatport Melodic House & Techno Top 100 (#2, neu, via BeatTracker, 05.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Rampa (Keinemusik) mit groovigem Melodic-House-Opener.",
+   "noteEn": "Rampa (Keinemusik) with a groovy melodic house opener.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#2, neu, via BeatTracker, 05.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Can't Stop",
+   "artist": "Wh0",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-06",
+   "source": "Beatport House Top 100 (#29, via BeatTracker, 05.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "Treibender House-Banger von Wh0, frisch in den Top 30.",
+   "noteEn": "Driving house banger from Wh0, fresh in the top 30.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#29, via BeatTracker, 05.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Lavandera",
+   "artist": "Zapapaya, La Negra Hawkins, Mafeā",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-06",
+   "source": "Beatport Latin Electronic Top 100 (#5, neu, via BeatTracker, 05.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Frischer Latin-Groove von Zapapaya, neu in den Top 5.",
+   "noteEn": "Fresh Latin groove from Zapapaya, a new entry in the top five.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#5, neu, via BeatTracker, 05.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
   {
    "title": "Made of Fire",
    "artist": "Alex Macondo, Solvān",
