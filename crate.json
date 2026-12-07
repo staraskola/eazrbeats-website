@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-06",
+ "exported": "2026-12-07",
  "tracks": [
+  {
+   "title": "Antaratma (Original Mix)",
+   "artist": "David Lopez, Nico Parga, Lobo DJ",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-07",
+   "source": "Beatport Latin Electronic Top 100 (#10, via BeatTracker, 07.12.)",
+   "sourceUrl": "https://beattracker.com/categories/latin-electronic/111",
+   "note": "Perkussiver Latin-Groove, frisch in den Top 10.",
+   "noteEn": "Percussive Latin groove, fresh in the top ten.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#10, via BeatTracker, 07.12.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
+    }
+   ]
+  },
+  {
+   "title": "Stay (Extended Mix)",
+   "artist": "Miishu, Ameh Fashi, Dj FKR",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-07",
+   "source": "Beatport Afro House Top 100 (#9, via BeatTracker, 07.12.)",
+   "sourceUrl": "https://beattracker.com/categories/afro-house/89",
+   "note": "Treibender Afro-Groove, frisch in die Top 10 gerutscht.",
+   "noteEn": "Driving afro groove, fresh in the top ten.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#9, via BeatTracker, 07.12.)",
+     "sourceUrl": "https://beattracker.com/categories/afro-house/89"
+    }
+   ]
+  },
+  {
+   "title": "Aguila (Original Mix)",
+   "artist": "Quinema",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-07",
+   "source": "Beatport Latin Electronic Top 100 (#11, via BeatTracker, 07.12.)",
+   "sourceUrl": "https://beattracker.com/categories/latin-electronic/111",
+   "note": "Treibender Latin-House-Groove, neu in den Top 15.",
+   "noteEn": "Driving Latin house groove, new in the top fifteen.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#11, via BeatTracker, 07.12.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
+    }
+   ]
+  },
   {
    "title": "Interstellar [Cornfield Chase]",
    "artist": "Kryder",
@@ -226,7 +277,7 @@
    "title": "Hell Yea",
    "artist": "AFROJACK, Parris Mitchell, Waxmaster",
    "genre": "house",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-12-03",
    "source": "EDMTunes",
    "sourceUrl": "https://www.edmtunes.com/2026/11/27/afrojack-hell-yea/",
@@ -336,7 +387,7 @@
    "title": "How He Works (feat. Nico Vega) (N-You-Up Remix)",
    "artist": "Louie Vega, Nico Vega",
    "genre": "afro-house",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-12-01",
    "source": "Beatport Afro House Top 100 (#17, via BeatTracker, 29.11.)",
    "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
@@ -357,7 +408,7 @@
    "title": "Panteras",
    "artist": "Reboot, Carloh",
    "genre": "house",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-12-01",
    "source": "Beatport House Top 100 (#23, via BeatTracker, 28.11.)",
    "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
@@ -785,7 +836,7 @@
    "title": "Lost (In All The Lights)",
    "artist": "Cassian",
    "genre": "melodic-house-techno",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-11-23",
    "source": "Beatport Melodic House & Techno Top 100 (#9)",
    "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90",
