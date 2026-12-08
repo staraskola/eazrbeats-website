@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-07",
+ "exported": "2026-12-08",
  "tracks": [
+  {
+   "title": "La Pata",
+   "artist": "Jesus Fernandez, PVTV",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-08",
+   "source": "Beatport Latin Electronic Top 100 (#19, via BeatTracker, 06.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Perkussiver Latin-Banger, taufrisch in den Top 20.",
+   "noteEn": "Percussive Latin banger, fresh in the top twenty.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#19, via BeatTracker, 06.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Domino (AMÉMÉ's Touch)",
+   "artist": "Oxia",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-08",
+   "source": "Beatport Afro House Top 100 (#13, via BeatTracker, 07.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Oxia mit AMÉMÉs Touch: warmer Afro-Groove, ganz frisch.",
+   "noteEn": "Oxia gets the AMÉMÉ touch: warm afro groove, brand new.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#13, via BeatTracker, 07.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Jungle",
+   "artist": "WUJI",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-08",
+   "source": "Beatport Afro House Top 100 (#17, via BeatTracker, 07.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Frischer Afro-Groove von WUJI, direkt in die Top 20.",
+   "noteEn": "Fresh afro groove from WUJI, straight into the top 20.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#17, via BeatTracker, 07.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
   {
    "title": "Antaratma (Original Mix)",
    "artist": "David Lopez, Nico Parga, Lobo DJ",
