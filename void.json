@@ -1,6 +1,61 @@
 {
- "exported": "2026-12-06",
+ "exported": "2026-12-08",
  "tracks": [
+  {
+   "title": "We Love",
+   "artist": "Colyn, HotLap",
+   "genre": "melodic-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-08",
+   "source": "Beatport Melodic House & Techno Top 100 (#17, via BeatTracker, 07.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Colyn und HotLap: treibender Melodic-Techno für den Floor.",
+   "noteEn": "Colyn and HotLap: driving melodic techno built for the floor.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#17, via BeatTracker, 07.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Feel Feels",
+   "artist": "Mathame",
+   "genre": "melodic-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-08",
+   "source": "Beatport Melodic House & Techno Top 100 (#26, via BeatTracker, 07.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Mathame im dunklen Afterlife-Sound, ganz frisch im Chart.",
+   "noteEn": "Mathame in full dark Afterlife mode, fresh in the chart.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#26, via BeatTracker, 07.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "KISS",
+   "artist": "R136a1",
+   "genre": "peak-time-driving",
+   "tier": "weekly",
+   "dateAdded": "2026-12-06",
+   "source": "Beatport Melodic House & Techno Top 100 (#30, via BeatTracker, 05.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "De Wittes und Sangiulianos Techno-Alias, dunkel und treibend.",
+   "noteEn": "Charlotte de Witte and Enrico Sangiuliano's techno alias, dark and driving.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#30, via BeatTracker, 05.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    },
+    {
+     "source": "Traxsource (Titelseite)",
+     "sourceUrl": "https://www.traxsource.com/title/2684820/r136a1"
+    }
+   ]
+  },
   {
    "title": "Matrix 432",
    "artist": "Paxtech",
