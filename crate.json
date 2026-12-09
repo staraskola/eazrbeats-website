@@ -1,6 +1,74 @@
 {
- "exported": "2026-12-08",
+ "exported": "2026-12-09",
  "tracks": [
+  {
+   "title": "Venus Dance",
+   "artist": "Chris Luno",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-09",
+   "source": "Beatport Melodic House & Techno Top 100 (#24, via BeatTracker, 08.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Schwebender Anjunadeep-Groove, ganz frisch.",
+   "noteEn": "Floaty Anjunadeep groove, brand new.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#24, via BeatTracker, 08.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Young Folks",
+   "artist": "Fahlberg, Elliot Vast",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-09",
+   "source": "Beatport Melodic House & Techno Top 100 (#23, via BeatTracker, 08.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Pfeif-Hook trifft warmen Melodic-House-Groove.",
+   "noteEn": "That whistle hook on a warm melodic house groove.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#23, via BeatTracker, 08.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Baila",
+   "artist": "Gary Caos, Provenzano, Gabry Sangineto",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-09",
+   "source": "Beatport Latin Electronic Top 100 (#12, via BeatTracker, 08.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Spanischer Latin-Groove, frisch in den Top 15.",
+   "noteEn": "Spanish-flavored Latin groove, fresh in the top fifteen.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#12, via BeatTracker, 08.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Shake That",
+   "artist": "Okan Evci, Paakman, SENATVS",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-09",
+   "source": "Beatport Afro House Top 100 (#11, via BeatTracker, 07.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Treibender Afro-Groove, frisch in den Top 15.",
+   "noteEn": "Driving afro groove, fresh in the top fifteen.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#11, via BeatTracker, 07.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
   {
    "title": "La Pata",
    "artist": "Jesus Fernandez, PVTV",
