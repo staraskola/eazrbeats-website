@@ -1,6 +1,82 @@
 {
- "exported": "2026-12-08",
+ "exported": "2026-12-09",
  "tracks": [
+  {
+   "title": "Innerbass",
+   "artist": "Wehbba, LUSU",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-09",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#4, via BeatTracker, 08.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Wehbba und LUSU auf Drumcode: tiefer Bass, voller Druck.",
+   "noteEn": "Wehbba and LUSU on Drumcode: deep low end, full pressure.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#4, via BeatTracker, 08.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "The Bells (Extended Mix)",
+   "artist": "HI-LO",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-09",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#12, via BeatTracker, 08.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Dunkler HI-LO-Roller mit Glocken, die sich durch den ganzen Track ziehen.",
+   "noteEn": "Dark HI-LO roller with bells ringing through the whole thing.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#12, via BeatTracker, 08.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    },
+    {
+     "source": "Techno Airlines Top 5 Tracks of the Week (30.11.–06.12.)",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    }
+   ]
+  },
+  {
+   "title": "Schnee Engel (Extended Version)",
+   "artist": "KUKO, panicbaby",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-09",
+   "source": "Beatport Hard Techno Top 100 (#4, via BeatTracker, 08.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Schneller Hard-Techno mit deutschem Vocal, 157 BPM.",
+   "noteEn": "Fast hard techno with a German vocal, 157 BPM.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#4, via BeatTracker, 08.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    },
+    {
+     "source": "Techno Airlines Top 5 Tracks of the Week (30.11.–06.12.)",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    }
+   ]
+  },
+  {
+   "title": "Kluster",
+   "artist": "Mik&Ale",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-09",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#16, via BeatTracker, 08.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100",
+   "note": "Hypnotischer Loop-Techno auf CLR, frisch eingestiegen.",
+   "noteEn": "Hypnotic loop techno on CLR, a fresh entry.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#16, via BeatTracker, 08.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100"
+    }
+   ]
+  },
   {
    "title": "We Love",
    "artist": "Colyn, HotLap",
