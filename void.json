@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-09",
+ "exported": "2026-12-10",
  "tracks": [
+  {
+   "title": "Into the Darkness",
+   "artist": "Alex Micca",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-10",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#4, via BeatTracker, 09.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Düster und treibend, frisch auf INVICTA.",
+   "noteEn": "Dark, relentless peak-time roller fresh on INVICTA.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#4, via BeatTracker, 09.12.)",
+     "sourceUrl": "https://beattracker.com/categories/peak-time-driving/6"
+    }
+   ]
+  },
+  {
+   "title": "Allein (Noise Not War Remix, Extended Mix)",
+   "artist": "Noise Not War, HZRD, Death of Mars",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-10",
+   "source": "Beatport Hard Techno Top 100 (#7, via BeatTracker, 09.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Harter Kick, dunkle Stimmung, schnell im Chart nach oben.",
+   "noteEn": "Hard-hitting kicks and a dark mood, climbing fast.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#7, via BeatTracker, 09.12.)",
+     "sourceUrl": "https://beattracker.com/categories/hard-techno/2"
+    }
+   ]
+  },
+  {
+   "title": "Hard Luv",
+   "artist": "Mark Broom, Alexandre Gomez",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-10",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#15, via BeatTracker, 09.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100",
+   "note": "Roher Hardgroove mit Swing, ganz neu auf Hardgroove.",
+   "noteEn": "Raw, swinging hardgroove tool straight off the label.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#15, via BeatTracker, 09.12.)",
+     "sourceUrl": "https://beattracker.com/categories/raw-deep-hypnotic/92"
+    }
+   ]
+  },
   {
    "title": "Innerbass",
    "artist": "Wehbba, LUSU",
