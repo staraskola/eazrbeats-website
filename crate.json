@@ -1,6 +1,74 @@
 {
- "exported": "2026-12-09",
+ "exported": "2026-12-10",
  "tracks": [
+  {
+   "title": "The Bass",
+   "artist": "Francis Mercier, AWEN",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-10",
+   "source": "Beatport Afro House Top 100 (#18, via BeatTracker, 09.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Francis Mercier mit treibendem neuen Afro-Groove.",
+   "noteEn": "Francis Mercier delivers a driving new afro groove.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#18, via BeatTracker, 09.12.)",
+     "sourceUrl": "https://beattracker.com/categories/afro-house/89"
+    }
+   ]
+  },
+  {
+   "title": "Music Sounds Better With You",
+   "artist": "Stardust",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-10",
+   "source": "Beatport House Top 100 (#17, via BeatTracker, 09.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "French-House-Klassiker, zurück ganz oben in den Charts.",
+   "noteEn": "A timeless French house classic, back near the top of the charts.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#17, via BeatTracker, 09.12.)",
+     "sourceUrl": "https://beattracker.com/categories/house/5"
+    }
+   ]
+  },
+  {
+   "title": "Tempo De Alarme",
+   "artist": "Syll",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-10",
+   "source": "Beatport Latin Electronic Top 100 (#12, via BeatTracker, 09.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Perkussiver Latin-Groove, frisch in den Top 15.",
+   "noteEn": "Percussive Latin groove, fresh in the top fifteen.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#12, via BeatTracker, 09.12.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
+    }
+   ]
+  },
+  {
+   "title": "Sweet Disposition (John Summit & Silver Panda Extended Remix)",
+   "artist": "The Temper Trap, John Summit, Silver Panda",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-10",
+   "source": "Beatport Melodic House & Techno Top 100 (#19, via BeatTracker, 09.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Indie-Hymne als gefühlvoller Melodic-House-Remix.",
+   "noteEn": "An indie anthem turned into a feel-good melodic house remix.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#19, via BeatTracker, 09.12.)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    }
+   ]
+  },
   {
    "title": "Venus Dance",
    "artist": "Chris Luno",
