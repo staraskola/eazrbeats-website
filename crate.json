@@ -1,6 +1,74 @@
 {
- "exported": "2026-12-10",
+ "exported": "2026-12-11",
  "tracks": [
+  {
+   "title": "Grandiosa",
+   "artist": "De Grandi, RONI",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-11",
+   "source": "Beatport Latin Electronic Top 100 (#24, via BeatTracker, 09.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Perkussiver Latin-Groove, taufrisch veröffentlicht.",
+   "noteEn": "Percussive Latin groove, fresh off release.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#24, via BeatTracker, 09.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Stupidisco (Extended)",
+   "artist": "Karl8 & Andrea Monta, Manuferz",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-11",
+   "source": "Beatport Afro House Top 100 (#12, via BeatTracker, 09.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Disco-Sample trifft treibenden Afro-Groove.",
+   "noteEn": "A disco sample meets a driving afro groove.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#12, via BeatTracker, 09.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Promised Land",
+   "artist": "Nick Curly, Joe Smooth",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-11",
+   "source": "Beatport House Top 100 (#30, via BeatTracker, 09.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "Joe-Smooth-Klassiker von 1987, jetzt als Nick-Curly-Edit.",
+   "noteEn": "Joe Smooth's 1987 house classic, reworked by Nick Curly.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#30, via BeatTracker, 09.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    }
+   ]
+  },
+  {
+   "title": "You & Me",
+   "artist": "Simone Santagati, Bohemoon, Ema Feud",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-11",
+   "source": "Beatport Afro House Top 100 (#21, via BeatTracker, 09.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Warmer Afro-Groove, ganz frisch veröffentlicht.",
+   "noteEn": "Warm afro groove, brand new release.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#21, via BeatTracker, 09.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
   {
    "title": "The Bass",
    "artist": "Francis Mercier, AWEN",
