@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-11",
+ "exported": "2026-12-12",
  "tracks": [
+  {
+   "title": "Answer Quick",
+   "artist": "Mark Reeve",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-12",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#11, via BeatTracker, 11.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Mark Reeve, straff und treibend, frisch vom 04.12.",
+   "noteEn": "Mark Reeve, tight and driving, fresh out this week.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#11, via BeatTracker, 11.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Graincore",
+   "artist": "Mik&Ale",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-12",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#17, via BeatTracker, 11.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100",
+   "note": "Körniger, rollender Groove auf CLR.",
+   "noteEn": "Gritty, rolling groove on CLR.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#17, via BeatTracker, 11.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Don't You Know The Vibe",
+   "artist": "Stoltenhoff, GNRØ",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-12",
+   "source": "Beatport Hard Techno Top 100 (#16, via BeatTracker, 11.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Neu auf Audiocode und gleich 18 Plätze nach oben.",
+   "noteEn": "Fresh on Audiocode and up 18 spots straight away.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#16, via BeatTracker, 11.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    }
+   ]
+  },
   {
    "title": "Magic Sense",
    "artist": "JOJ (IT)",
