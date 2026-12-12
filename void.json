@@ -22,16 +22,24 @@
    "title": "Graincore",
    "artist": "Mik&Ale",
    "genre": "raw-deep-hypnotic",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-12-12",
    "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#17, via BeatTracker, 11.12.)",
    "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100",
-   "note": "Körniger, rollender Groove auf CLR.",
-   "noteEn": "Gritty, rolling groove on CLR.",
+   "note": "Industrielle Texturen und ein hohler, hypnotischer Puls auf CLR.",
+   "noteEn": "Industrial textures and a cavernous hypnotic pulse on CLR.",
    "confirmations": [
     {
      "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#17, via BeatTracker, 11.12.)",
      "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100"
+    },
+    {
+     "source": "1001Tracklists – Chris Liebing, CLR Podcast 482 (2026-11-30)",
+     "sourceUrl": "https://www.1001tracklists.com/tracklist/m8lbdk9/mikandale-clr-podcast-482-2026-11-30.html"
+    },
+    {
+     "source": "1001Tracklists – Scorch Felix Live 510 (2026-12-10)",
+     "sourceUrl": "https://www.1001tracklists.com/tracklist/1412p9dt/scorch-felix-scorch-felix-live-510-2026-12-10.html"
     }
    ]
   },
@@ -49,6 +57,143 @@
     {
      "source": "Beatport Hard Techno Top 100 (#16, via BeatTracker, 11.12.)",
      "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Innerbass",
+   "artist": "Wehbba, LUSU",
+   "genre": "peak-time-driving",
+   "tier": "weekly",
+   "dateAdded": "2026-12-12",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#1, via BeatTracker, 11.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Drumcodes letzte Platte des Jahres: fetter Acid-Bass, Platz 1.",
+   "noteEn": "Drumcode's last release of the year: heavy acid bass, sitting at No. 1.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#4, via BeatTracker, 08.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    },
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#1, via BeatTracker, 11.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    },
+    {
+     "source": "EDMTunes (Drumcode DC362)",
+     "sourceUrl": "https://www.edmtunes.com/2026/12/04/wehbba-lusu-innerbass/"
+    },
+    {
+     "source": "Techno Station",
+     "sourceUrl": "https://technostation.tv/wehbba-lusu-launch-thrilling-collaborative-debut-on-drumcode-with-innerbass/"
+    }
+   ]
+  },
+  {
+   "title": "The Bells (Extended Mix)",
+   "artist": "HI-LO",
+   "genre": "peak-time-driving",
+   "tier": "weekly",
+   "dateAdded": "2026-12-12",
+   "source": "Techno Airlines Top 5 Techno Tracks of the Week (30.11.–06.12., #4)",
+   "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week",
+   "note": "Dunkler HI-LO-Roller mit Glocken, die durchlaufen.",
+   "noteEn": "Dark HI-LO roller with bells ringing all the way through.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#12, via BeatTracker, 08.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    },
+    {
+     "source": "Techno Airlines Top 5 Tracks of the Week (30.11.–06.12.)",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    },
+    {
+     "source": "Techno Airlines Top 5 Techno Tracks of the Week (30.11.–06.12., #4)",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    },
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#10, via BeatTracker, 11.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Schnee Engel (Extended Version)",
+   "artist": "KUKO, panicbaby",
+   "genre": "hard-techno",
+   "tier": "weekly",
+   "dateAdded": "2026-12-12",
+   "source": "Techno Airlines Top 5 Techno Tracks of the Week (30.11.–06.12., #1)",
+   "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week",
+   "note": "157-BPM-Version von Schnee Engel, harter KRACH-Abriss.",
+   "noteEn": "Schnee Engel at 157 BPM, a proper KRACH hard techno smasher.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#4, via BeatTracker, 08.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    },
+    {
+     "source": "Techno Airlines Top 5 Tracks of the Week (30.11.–06.12.)",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    },
+    {
+     "source": "Techno Airlines Top 5 Techno Tracks of the Week (30.11.–06.12., #1)",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    },
+    {
+     "source": "Beatport Hard Techno Top 100 (#2, via BeatTracker, 11.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    }
+   ]
+  },
+  {
+   "title": "We Love",
+   "artist": "Colyn, HotLap",
+   "genre": "melodic-techno",
+   "tier": "weekly",
+   "dateAdded": "2026-12-12",
+   "source": "Techno Airlines Top 5 Techno Tracks of the Week (30.11.–06.12., #5)",
+   "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week",
+   "note": "Colyn und HotLap: treibender Melodic-Techno für den Floor.",
+   "noteEn": "Colyn and HotLap: driving melodic techno built for the floor.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#17, via BeatTracker, 07.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    },
+    {
+     "source": "Techno Airlines Top 5 Techno Tracks of the Week (30.11.–06.12., #5)",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    },
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#6, via BeatTracker, 11.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Feel Feels",
+   "artist": "Mathame",
+   "genre": "melodic-techno",
+   "tier": "weekly",
+   "dateAdded": "2026-12-12",
+   "source": "Techno Airlines Top 5 Techno Tracks of the Week (30.11.–06.12., #3)",
+   "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week",
+   "note": "Mathames lang gespielte Tomorrowland-ID, jetzt auf NEO draußen.",
+   "noteEn": "Mathame's long-teased Tomorrowland ID, finally out on NEO.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#26, via BeatTracker, 07.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    },
+    {
+     "source": "Techno Airlines Top 5 Techno Tracks of the Week (30.11.–06.12., #3)",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    },
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#14, via BeatTracker, 11.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
     }
    ]
   },
@@ -167,65 +312,6 @@
    ]
   },
   {
-   "title": "Innerbass",
-   "artist": "Wehbba, LUSU",
-   "genre": "peak-time-driving",
-   "tier": "daily",
-   "dateAdded": "2026-12-09",
-   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#4, via BeatTracker, 08.12.)",
-   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
-   "note": "Wehbba und LUSU auf Drumcode: tiefer Bass, voller Druck.",
-   "noteEn": "Wehbba and LUSU on Drumcode: deep low end, full pressure.",
-   "confirmations": [
-    {
-     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#4, via BeatTracker, 08.12.)",
-     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
-    }
-   ]
-  },
-  {
-   "title": "The Bells (Extended Mix)",
-   "artist": "HI-LO",
-   "genre": "peak-time-driving",
-   "tier": "daily",
-   "dateAdded": "2026-12-09",
-   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#12, via BeatTracker, 08.12.)",
-   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
-   "note": "Dunkler HI-LO-Roller mit Glocken, die sich durch den ganzen Track ziehen.",
-   "noteEn": "Dark HI-LO roller with bells ringing through the whole thing.",
-   "confirmations": [
-    {
-     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#12, via BeatTracker, 08.12.)",
-     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
-    },
-    {
-     "source": "Techno Airlines Top 5 Tracks of the Week (30.11.–06.12.)",
-     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
-    }
-   ]
-  },
-  {
-   "title": "Schnee Engel (Extended Version)",
-   "artist": "KUKO, panicbaby",
-   "genre": "hard-techno",
-   "tier": "daily",
-   "dateAdded": "2026-12-09",
-   "source": "Beatport Hard Techno Top 100 (#4, via BeatTracker, 08.12.)",
-   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
-   "note": "Schneller Hard-Techno mit deutschem Vocal, 157 BPM.",
-   "noteEn": "Fast hard techno with a German vocal, 157 BPM.",
-   "confirmations": [
-    {
-     "source": "Beatport Hard Techno Top 100 (#4, via BeatTracker, 08.12.)",
-     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
-    },
-    {
-     "source": "Techno Airlines Top 5 Tracks of the Week (30.11.–06.12.)",
-     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
-    }
-   ]
-  },
-  {
    "title": "Kluster",
    "artist": "Mik&Ale",
    "genre": "raw-deep-hypnotic",
@@ -239,40 +325,6 @@
     {
      "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#16, via BeatTracker, 08.12.)",
      "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100"
-    }
-   ]
-  },
-  {
-   "title": "We Love",
-   "artist": "Colyn, HotLap",
-   "genre": "melodic-techno",
-   "tier": "daily",
-   "dateAdded": "2026-12-08",
-   "source": "Beatport Melodic House & Techno Top 100 (#17, via BeatTracker, 07.12.)",
-   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
-   "note": "Colyn und HotLap: treibender Melodic-Techno für den Floor.",
-   "noteEn": "Colyn and HotLap: driving melodic techno built for the floor.",
-   "confirmations": [
-    {
-     "source": "Beatport Melodic House & Techno Top 100 (#17, via BeatTracker, 07.12.)",
-     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
-    }
-   ]
-  },
-  {
-   "title": "Feel Feels",
-   "artist": "Mathame",
-   "genre": "melodic-techno",
-   "tier": "daily",
-   "dateAdded": "2026-12-08",
-   "source": "Beatport Melodic House & Techno Top 100 (#26, via BeatTracker, 07.12.)",
-   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
-   "note": "Mathame im dunklen Afterlife-Sound, ganz frisch im Chart.",
-   "noteEn": "Mathame in full dark Afterlife mode, fresh in the chart.",
-   "confirmations": [
-    {
-     "source": "Beatport Melodic House & Techno Top 100 (#26, via BeatTracker, 07.12.)",
-     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
     }
    ]
   },
