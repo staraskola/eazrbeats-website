@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-11",
+ "exported": "2026-12-12",
  "tracks": [
+  {
+   "title": "Amiguito",
+   "artist": "Jesus Fernandez, Flagrant Drvms",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-12",
+   "source": "Beatport Latin Electronic Top 100 (#17, via BeatTracker, 11.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Perkussiver Latin-Groove, frisch in den Top 20.",
+   "noteEn": "Percussive Latin groove, fresh in the top twenty.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#17, via BeatTracker, 11.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Zafira",
+   "artist": "KVISION, CAVALLI (IT)",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-12",
+   "source": "Beatport Afro House Top 100 (#10, via BeatTracker, 11.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Treibender Afro-Groove, schon in den Top 10.",
+   "noteEn": "Driving afro groove, already in the top ten.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#10, via BeatTracker, 11.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "My Life Is A Disco (In The Mix)",
+   "artist": "MIXMASTERS, Mellizos",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-12",
+   "source": "Beatport House Top 100 (#27, via BeatTracker, 11.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "Disco-Sample trifft treibenden House-Groove von Mellizos.",
+   "noteEn": "A disco sample meets a driving house groove from Mellizos.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#27, via BeatTracker, 11.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    }
+   ]
+  },
   {
    "title": "Grandiosa",
    "artist": "De Grandi, RONI",
