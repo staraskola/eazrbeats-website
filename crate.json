@@ -1,6 +1,91 @@
 {
- "exported": "2026-12-12",
+ "exported": "2026-12-13",
  "tracks": [
+  {
+   "title": "Psychedelic",
+   "artist": "DREYA V",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-13",
+   "source": "Beatport Melodic House & Techno Top 100 (#9, via BeatTracker, 12.12.)",
+   "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90",
+   "note": "Groovy Tech-House-Seite der Melodic-Charts, schon Top 10.",
+   "noteEn": "The groovy tech-house side of the melodic charts, already top 10.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#9, via BeatTracker, 12.12.)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    }
+   ]
+  },
+  {
+   "title": "Sonibloom",
+   "artist": "Max Pavlov",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-13",
+   "source": "Beatport Afro House Top 100 (#24, via BeatTracker, 12.12.)",
+   "sourceUrl": "https://beattracker.com/categories/afro-house/89",
+   "note": "Zweiter Max-Pavlov-Treffer: luftiger, treibender Afro-Groove.",
+   "noteEn": "A second Max Pavlov entry: airy, driving afro groove.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#24, via BeatTracker, 12.12.)",
+     "sourceUrl": "https://beattracker.com/categories/afro-house/89"
+    }
+   ]
+  },
+  {
+   "title": "Panorama",
+   "artist": "Mosoo, Sentin",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-13",
+   "source": "Beatport Melodic House & Techno Top 100 (#22, Neueinstieg, via BeatTracker, 12.12.)",
+   "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90",
+   "note": "Warmer Melodic House auf Magnifik, frisch eingestiegen.",
+   "noteEn": "Warm melodic house on Magnifik, a fresh chart entry.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#22, via BeatTracker, 12.12.)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    }
+   ]
+  },
+  {
+   "title": "Tabaco Camel",
+   "artist": "Noise Mafia, PETERBLUE",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-13",
+   "source": "Beatport Latin Electronic Top 100 (#19, via BeatTracker, 12.12.)",
+   "sourceUrl": "https://beattracker.com/categories/latin-electronic/111",
+   "note": "Tribal-Latin-Groove von Noise Mafia, frisch in den Top 20.",
+   "noteEn": "Tribal Latin groove from Noise Mafia, fresh in the top 20.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#19, via BeatTracker, 12.12.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
+    }
+   ]
+  },
+  {
+   "title": "Ileke",
+   "artist": "Pablo Fierro",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-13",
+   "source": "Beatport Afro House Top 100 (#23, via BeatTracker, 12.12.)",
+   "sourceUrl": "https://beattracker.com/categories/afro-house/89",
+   "note": "Pablo Fierros warmer Perkussions-Groove, frisch in den Top 25.",
+   "noteEn": "Pablo Fierro's warm percussive groove, fresh in the top 25.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#23, via BeatTracker, 12.12.)",
+     "sourceUrl": "https://beattracker.com/categories/afro-house/89"
+    }
+   ]
+  },
   {
    "title": "Amiguito",
    "artist": "Jesus Fernandez, Flagrant Drvms",
@@ -396,7 +481,7 @@
    "title": "Flexion",
    "artist": "Rampa, AN21, Samm (BE)",
    "genre": "melodic-house-techno",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-12-06",
    "source": "Beatport Melodic House & Techno Top 100 (#2, neu, via BeatTracker, 05.12.)",
    "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
@@ -405,6 +490,14 @@
    "confirmations": [
     {
      "source": "Beatport Melodic House & Techno Top 100 (#2, neu, via BeatTracker, 05.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    },
+    {
+     "source": "Techno Airlines Top 5 Techno Tracks of the Week (30.11.–06.12., #2)",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    },
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#1, via BeatTracker, 11.12.)",
      "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
     }
    ]
