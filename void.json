@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-12",
+ "exported": "2026-12-13",
  "tracks": [
+  {
+   "title": "Nur Dich",
+   "artist": "Kobosil, LoSin",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-13",
+   "source": "Beatport Hard Techno Top 100 (#1, Neueinstieg, via BeatTracker, 12.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Kobosil und LoSin, steigt direkt auf Platz 1 ein.",
+   "noteEn": "Kobosil and LoSin, straight in at number one.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#1, Neueinstieg, via BeatTracker, 12.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    }
+   ]
+  },
+  {
+   "title": "DWAD",
+   "artist": "Wehbba, LUSU",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-13",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#13, via BeatTracker, 12.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Die zweite Drumcode-Waffe neben Innerbass, roh und treibend.",
+   "noteEn": "The other Drumcode weapon next to Innerbass, raw and driving.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#13, via BeatTracker, 12.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Umami",
+   "artist": "Simone Zino",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-13",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#13, via BeatTracker, 12.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100",
+   "note": "Hypnotischer Loop-Techno, klettert schnell nach oben.",
+   "noteEn": "Hypnotic loop-driven techno, climbing fast.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#13, via BeatTracker, 12.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100"
+    }
+   ]
+  },
   {
    "title": "Answer Quick",
    "artist": "Mark Reeve",
