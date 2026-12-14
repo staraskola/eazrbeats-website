@@ -1,6 +1,74 @@
 {
- "exported": "2026-12-13",
+ "exported": "2026-12-14",
  "tracks": [
+  {
+   "title": "Thank You Evan",
+   "artist": "Kaufmann (DE)",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-14",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#8, via BeatTracker, 13.12.)",
+   "sourceUrl": "https://beattracker.com/categories/peak-time-driving-techno/6",
+   "note": "Frischer Peak-Time-Roller, in einer Woche in die Top 10.",
+   "noteEn": "Fresh peak-time roller that shot into the top 10 in a week.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#8, via BeatTracker, 13.12.)",
+     "sourceUrl": "https://beattracker.com/categories/peak-time-driving-techno/6"
+    }
+   ]
+  },
+  {
+   "title": "Open Up",
+   "artist": "Victor Ruiz, Kos:mo, Jabul",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-14",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#16, via BeatTracker, 13.12.)",
+   "sourceUrl": "https://beattracker.com/categories/peak-time-driving-techno/6",
+   "note": "Victor Ruiz trifft Kos:mo: schnell, laut, gebaut für die Peak.",
+   "noteEn": "Victor Ruiz meets Kos:mo: fast, loud and built for peak time.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#16, via BeatTracker, 13.12.)",
+     "sourceUrl": "https://beattracker.com/categories/peak-time-driving-techno/6"
+    }
+   ]
+  },
+  {
+   "title": "Ahead Of Me",
+   "artist": "David Temessi, CENSURE",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-14",
+   "source": "Beatport Hard Techno Top 100 (#10, via BeatTracker, 13.12.)",
+   "sourceUrl": "https://beattracker.com/categories/hard-techno/2",
+   "note": "Harter Neueinstieg mit stampfendem Kick, direkt Top 10.",
+   "noteEn": "Pounding hard techno newcomer, straight into the top 10.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#10, via BeatTracker, 13.12.)",
+     "sourceUrl": "https://beattracker.com/categories/hard-techno/2"
+    }
+   ]
+  },
+  {
+   "title": "The City Never Sleeps (Ripper Mix)",
+   "artist": "Cleric",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-14",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#17, via BeatTracker, 13.12.)",
+   "sourceUrl": "https://beattracker.com/categories/raw-deep-hypnotic-techno/92",
+   "note": "Rauer, düsterer Clergy-Track für die späten Stunden.",
+   "noteEn": "Raw, dark Clergy cut for the late hours.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#17, via BeatTracker, 13.12.)",
+     "sourceUrl": "https://beattracker.com/categories/raw-deep-hypnotic-techno/92"
+    }
+   ]
+  },
   {
    "title": "Nur Dich",
    "artist": "Kobosil, LoSin",
