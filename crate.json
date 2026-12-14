@@ -1,6 +1,91 @@
 {
- "exported": "2026-12-13",
+ "exported": "2026-12-14",
  "tracks": [
+  {
+   "title": "Bad & Boujee",
+   "artist": "David Hopperman, KIDY",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-14",
+   "source": "Beatport Afro House Top 100 (#25, via BeatTracker, 12.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Treibender Afro-Groove mit frechem Titel.",
+   "noteEn": "Driving afro groove with a cheeky title.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#25, via BeatTracker, 12.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Digital Future Analog Feeling",
+   "artist": "DEPARTAMENTO",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-14",
+   "source": "Beatport Melodic House & Techno Top 100 (#25, via BeatTracker, 13.12.)",
+   "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90",
+   "note": "Diynamic-Neuheit mit warmem, analogem Groove.",
+   "noteEn": "Fresh Diynamic cut with a warm, analog groove.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#25, via BeatTracker, 13.12.)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    }
+   ]
+  },
+  {
+   "title": "Pussy Pop",
+   "artist": "MJ Nebreda",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-14",
+   "source": "Beatport Latin Electronic Top 100 (#21, via BeatTracker, 12.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Frecher Latin-Club-Banger, frisch im Chart.",
+   "noteEn": "Cheeky Latin club banger, fresh in the chart.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#21, via BeatTracker, 12.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Yemanya",
+   "artist": "Nina Wild",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-14",
+   "source": "Beatport Latin Electronic Top 100 (#15, via BeatTracker, 12.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Spiritueller Latin-Groove, frisch in den Top 15.",
+   "noteEn": "Spiritual Latin groove, fresh in the top fifteen.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#15, via BeatTracker, 12.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Peach",
+   "artist": "Vintage Culture, Nariman, Solin",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-14",
+   "source": "Beatport Melodic House & Techno Top 100 (#27, via BeatTracker, 13.12.)",
+   "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90",
+   "note": "Vintage Culture melodisch und sonnig, frisch im Chart.",
+   "noteEn": "Vintage Culture going melodic and sunny, fresh in the chart.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#27, via BeatTracker, 13.12.)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    }
+   ]
+  },
   {
    "title": "Psychedelic",
    "artist": "DREYA V",
@@ -845,15 +930,23 @@
    "title": "A Special Groove (Let's Groove)",
    "artist": "George Morel, Job De Jong",
    "genre": "house",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-11-30",
    "source": "Beatport House Top 100 (#15, via BeatTracker, 28.11.)",
    "sourceUrl": "https://beattracker.com/categories/house/5",
-   "note": "Frischer House-Groove, gerade erst drei Tage alt.",
-   "noteEn": "Fresh house groove, barely three days old.",
+   "note": "Job de Jong & George Morel machen aus einem House-Klassiker einen neuen Hit.",
+   "noteEn": "Job de Jong and George Morel turn a house classic into a brand new hit.",
    "confirmations": [
     {
-     "source": "Beatport House Top 100 (#15, via BeatTracker, 28.11.)",
+     "source": "Beatportal",
+     "sourceUrl": "https://www.beatportal.com/articles/1739206-job-de-jong-revisits-a-house-classic-with-a-special-groove-lets-groove-feat-george-morel"
+    },
+    {
+     "source": "DJ Mag",
+     "sourceUrl": "https://djmag.com/watch/george-morel-lets-groove-making-of-unexpected-timeless-hit"
+    },
+    {
+     "source": "Beatport House Top 100 (#3, via BeatTracker, 12.12.)",
      "sourceUrl": "https://beattracker.com/categories/house/5"
     }
    ]
@@ -1467,16 +1560,24 @@
    "title": "Sambei",
    "artist": "Eran Hersh, Aycond, NOTHANKYOU",
    "genre": "afro-house",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-11-13",
    "source": "Beatport Afro House Top 100 (#3, 09.11.)",
    "sourceUrl": "https://beachgrooves.com/chart/beatport-top-10-afro-house-02-apr-2026/",
-   "note": "Treibender Afro-Groove, der sich stetig hochschraubt.",
-   "noteEn": "A driving afro groove that keeps building and building.",
+   "note": "ERANs SAMBEI ist jetzt die Nummer 1 im Afro-House.",
+   "noteEn": "ERAN's SAMBEI is now the number one afro house track.",
    "confirmations": [
     {
-     "source": "Beatport Afro House Top 100 (#3, 09.11.)",
-     "sourceUrl": "https://beachgrooves.com/chart/beatport-top-10-afro-house-02-apr-2026/"
+     "source": "Beatportal",
+     "sourceUrl": "https://www.beatportal.com/articles/1726250-eran-tops-afro-house-chart-with-1-single-sambei"
+    },
+    {
+     "source": "Magnetic Magazine",
+     "sourceUrl": "https://magneticmag.com/2026/12/eran-interview/"
+    },
+    {
+     "source": "Beatport Afro House Top 100 (#1, via BeatTracker, 12.12.)",
+     "sourceUrl": "https://beattracker.com/categories/afro-house/89"
     }
    ]
   },
