@@ -1,6 +1,61 @@
 {
- "exported": "2026-12-14",
+ "exported": "2026-12-15",
  "tracks": [
+  {
+   "title": "Bass Diva",
+   "artist": "Dale Howard",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-15",
+   "source": "Beatport House Top 100 (#19, via BeatTracker, 14.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "Bassiger House-Banger, frisch in den Top 20.",
+   "noteEn": "Bassy house banger, fresh in the top twenty.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#19, via BeatTracker, 14.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    }
+   ]
+  },
+  {
+   "title": "House Music",
+   "artist": "Eran Hersh, Tekkman, DJ Freespirit",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-15",
+   "source": "Beatport Afro House Top 100 (#22, via BeatTracker, 14.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Eran Hersh mit treibendem Afro-House-Groove.",
+   "noteEn": "Eran Hersh delivers a driving afro house groove.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#22, via BeatTracker, 14.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "La Raíz",
+   "artist": "Stilo Mancia, Diego Antoine, Space Castorz",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-15",
+   "source": "Beatportal",
+   "sourceUrl": "https://www.beatportal.com/articles/1592004-stilo-mancia-diego-antoine-space-castorz-unearth-la-raiz",
+   "note": "Argentinischer Latin-Groove, von Beatportal gefeaturt.",
+   "noteEn": "Argentine Latin groove, featured by Beatportal.",
+   "confirmations": [
+    {
+     "source": "Beatportal",
+     "sourceUrl": "https://www.beatportal.com/articles/1592004-stilo-mancia-diego-antoine-space-castorz-unearth-la-raiz"
+    },
+    {
+     "source": "Beatport Latin Electronic Top 100 (#26, via BeatTracker, 12.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
   {
    "title": "Bad & Boujee",
    "artist": "David Hopperman, KIDY",
@@ -3016,7 +3071,7 @@
    "source": "Beatport House Top 100",
    "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
    "note": "Defected-Remix mit viel Liebe in den Sets.",
-   "noteEn": "A Defected remix getting a lot of love in sets."
+   "noteEn": "A Defected remix getting plenty of love in sets."
   },
   {
    "title": "Funky Feeling (Extended Mix)",
@@ -3025,7 +3080,7 @@
    "source": "Beatport House Top 100",
    "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
    "note": "Funky House, genau wie der Name verspricht.",
-   "noteEn": "Funky house, exactly what the name promises."
+   "noteEn": "Funky house, just like the name promises."
   },
   {
    "title": "Movin' To The Sun",
