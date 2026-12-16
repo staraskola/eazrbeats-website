@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-15",
+ "exported": "2026-12-16",
  "tracks": [
+  {
+   "title": "Que Rico",
+   "artist": "JUNO (DE)",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-16",
+   "source": "Beatport Afro House Top 100 (#25, via BeatTracker, 14.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Verspielter Afro-Groove, frisch in den Top 25.",
+   "noteEn": "Playful afro groove, fresh in the top 25.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#25, via BeatTracker, 14.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Love Put Us Into a Groove",
+   "artist": "Nico Parga, Dj Jose Gonzalez",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-16",
+   "source": "Beatport Latin Electronic Top 100 (#16, via BeatTracker, 15.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Treibender Latin-Groove, frisch in den Top 20.",
+   "noteEn": "Driving Latin groove, fresh in the top twenty.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#16, via BeatTracker, 15.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Back Together",
+   "artist": "Omari",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-16",
+   "source": "Beatport House Top 100 (#25, via BeatTracker, 15.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "Soulvoller House-Groove, frisch in den Top 25.",
+   "noteEn": "Soulful house groove, fresh in the top 25.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#25, via BeatTracker, 15.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    }
+   ]
+  },
   {
    "title": "Bass Diva",
    "artist": "Dale Howard",
