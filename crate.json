@@ -1,6 +1,91 @@
 {
- "exported": "2026-12-16",
+ "exported": "2026-12-17",
  "tracks": [
+  {
+   "title": "Pjanoo (Club Mix)",
+   "artist": "Eric Prydz",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-17",
+   "source": "Beatport Melodic House & Techno Top 100 (#22, via BeatTracker, 15.12.)",
+   "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90",
+   "note": "Der Prog-House-Klassiker ist wieder oben.",
+   "noteEn": "The prog house classic is charting again.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#22, via BeatTracker, 15.12.)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    }
+   ]
+  },
+  {
+   "title": "DU DU DURO",
+   "artist": "hhunter",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-17",
+   "source": "Beatport Latin Electronic Top 100 (#17, via BeatTracker, 15.12.)",
+   "sourceUrl": "https://beattracker.com/categories/latin-electronic/111",
+   "note": "Perkussiver Latin-Banger, frisch in den Charts.",
+   "noteEn": "Percussive Latin banger, fresh in the charts.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#17, via BeatTracker, 15.12.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
+    }
+   ]
+  },
+  {
+   "title": "Life Is Simple (Move Your Body)",
+   "artist": "Marshall Jefferson, Maesic, Salomé Das",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-17",
+   "source": "Beatport Afro House Top 100 (#22, via BeatTracker, 15.12.)",
+   "sourceUrl": "https://beattracker.com/categories/afro-house/89",
+   "note": "House-Pionier Marshall Jefferson meets Afro-Groove.",
+   "noteEn": "House pioneer Marshall Jefferson meets afro groove.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#22, via BeatTracker, 15.12.)",
+     "sourceUrl": "https://beattracker.com/categories/afro-house/89"
+    }
+   ]
+  },
+  {
+   "title": "Da Fonk (feat. Joni)",
+   "artist": "Mochakk",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-17",
+   "source": "Beatport House Top 100 (#19, via BeatTracker, 15.12.)",
+   "sourceUrl": "https://beattracker.com/categories/house/5",
+   "note": "Groovy House-Opener mit Jonis Vocal-Hook.",
+   "noteEn": "Groovy house opener with Joni's vocal hook.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#19, via BeatTracker, 15.12.)",
+     "sourceUrl": "https://beattracker.com/categories/house/5"
+    }
+   ]
+  },
+  {
+   "title": "Dochina",
+   "artist": "RBØR",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-17",
+   "source": "Beatport Afro House Top 100 (#18, via BeatTracker, 15.12.)",
+   "sourceUrl": "https://beattracker.com/categories/afro-house/89",
+   "note": "RBØR wieder da: treibender Afro-House-Groove.",
+   "noteEn": "RBØR's back with a driving afro house groove.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#18, via BeatTracker, 15.12.)",
+     "sourceUrl": "https://beattracker.com/categories/afro-house/89"
+    }
+   ]
+  },
   {
    "title": "Que Rico",
    "artist": "JUNO (DE)",
