@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-16",
+ "exported": "2026-12-17",
  "tracks": [
+  {
+   "title": "Blackfall",
+   "artist": "Omid Jey",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-17",
+   "source": "Beatport Hard Techno Top 100 (#10, via BeatTracker, 17.12.)",
+   "sourceUrl": "https://beattracker.com/categories/hard-techno/2",
+   "note": "Dunkler, harter Brecher mit Sog nach unten.",
+   "noteEn": "Dark, relentless hard techno roller that pulls you under.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#10, +22, via BeatTracker, 17.12.)",
+     "sourceUrl": "https://beattracker.com/categories/hard-techno/2"
+    }
+   ]
+  },
+  {
+   "title": "Rush Hour",
+   "artist": "O.B.I., PRAKAS",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-17",
+   "source": "Beatport Hard Techno Top 100 (#16, via BeatTracker, 17.12.)",
+   "sourceUrl": "https://beattracker.com/categories/hard-techno/2",
+   "note": "Schneller Hard-Techno mit Druck für die Spitze der Nacht.",
+   "noteEn": "Fast, pressure-heavy hard techno for the top of the night.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#16, +7, via BeatTracker, 17.12.)",
+     "sourceUrl": "https://beattracker.com/categories/hard-techno/2"
+    }
+   ]
+  },
+  {
+   "title": "Amen",
+   "artist": "AIO, Nico Banfi",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-17",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#15, via BeatTracker, 17.12.)",
+   "sourceUrl": "https://beattracker.com/categories/techno-peak-time-driving/6",
+   "note": "Treibender Peak-Time-Techno mit großem Moment.",
+   "noteEn": "Driving peak-time weapon with a big lift.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#15, +5, via BeatTracker, 17.12.)",
+     "sourceUrl": "https://beattracker.com/categories/techno-peak-time-driving/6"
+    }
+   ]
+  },
   {
    "title": "Nevermind The Pain",
    "artist": "David Temessi, CENSURE",
