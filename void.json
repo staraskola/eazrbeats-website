@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-17",
+ "exported": "2026-12-18",
  "tracks": [
+  {
+   "title": "Turn It Up (Extended Mix)",
+   "artist": "Charles D (USA)",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-18",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#15, via BeatTracker, 17.12.)",
+   "sourceUrl": "https://beattracker.com/categories/techno-peak-time-driving/6",
+   "note": "Treibender Peak-Time-Tool mit Vollgas-Energie.",
+   "noteEn": "Driving peak-time tool that keeps the floor locked in.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#15, via BeatTracker, 17.12.)",
+     "sourceUrl": "https://beattracker.com/categories/techno-peak-time-driving/6"
+    }
+   ]
+  },
+  {
+   "title": "Chord Memory",
+   "artist": "Erevos",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-18",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#22, via BeatTracker, 17.12.)",
+   "sourceUrl": "https://beattracker.com/categories/techno-raw-deep-hypnotic/92",
+   "note": "Hypnotische Akkord-Schleifen im tiefen Groove.",
+   "noteEn": "Hypnotic chord loops rolling deep and steady.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#22, via BeatTracker, 17.12.)",
+     "sourceUrl": "https://beattracker.com/categories/techno-raw-deep-hypnotic/92"
+    }
+   ]
+  },
+  {
+   "title": "Rauch (Extended Mix)",
+   "artist": "POLTERGST",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-18",
+   "source": "Beatport Hard Techno Top 100 (#20, via BeatTracker, 17.12.)",
+   "sourceUrl": "https://beattracker.com/categories/hard-techno/2",
+   "note": "Harter, rauchiger Kick-Druck für die späten Stunden.",
+   "noteEn": "Hard, smoky kick pressure for the late hours.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#20, via BeatTracker, 17.12.)",
+     "sourceUrl": "https://beattracker.com/categories/hard-techno/2"
+    }
+   ]
+  },
   {
    "title": "Blackfall",
    "artist": "Omid Jey",
