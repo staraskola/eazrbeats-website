@@ -1,6 +1,91 @@
 {
- "exported": "2026-12-17",
+ "exported": "2026-12-18",
  "tracks": [
+  {
+   "title": "Baby",
+   "artist": "Afrokillerz",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-18",
+   "source": "Beatport Afro House Top 100 (#13, via BeatTracker, 17.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Treibender Afro-Groove, schon in den Top 15.",
+   "noteEn": "Driving afro groove, already in the top fifteen.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#13, via BeatTracker, 17.12.)",
+     "sourceUrl": "https://beattracker.com/categories/afro-house/89"
+    }
+   ]
+  },
+  {
+   "title": "I Want Your Soul",
+   "artist": "Armand Van Helden",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-18",
+   "source": "Beatport House Top 100 (#20, via BeatTracker, 17.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "Zeitloser House-Vibe, frisch zurück in den Top 20.",
+   "noteEn": "A timeless house vibe, back in the top 20.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#20, via BeatTracker, 17.12.)",
+     "sourceUrl": "https://beattracker.com/categories/house/5"
+    }
+   ]
+  },
+  {
+   "title": "Love Parade",
+   "artist": "Da Hool, Cassian, YOTTO",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-18",
+   "source": "Beatport Melodic House & Techno Top 100 (#20, via BeatTracker, 16.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Trance-Hymne neu interpretiert von Cassian und YOTTO.",
+   "noteEn": "A trance anthem reimagined by Cassian and YOTTO.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#20, via BeatTracker, 16.12.)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    }
+   ]
+  },
+  {
+   "title": "Vai Não Pare (Take My Body)",
+   "artist": "Filipe Guerra, Clementaum",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-18",
+   "source": "Beatport Latin Electronic Top 100 (#16, via BeatTracker, 17.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Brasilianischer Latin-Groove, frisch in den Top 20.",
+   "noteEn": "Brazilian-flavored Latin groove, fresh in the top twenty.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#16, via BeatTracker, 17.12.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
+    }
+   ]
+  },
+  {
+   "title": "Find Me",
+   "artist": "Neil Amarey, Loudr",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-18",
+   "source": "Beatport Afro House Top 100 (#12, via BeatTracker, 17.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Warmer Afro-Groove, frisch in den Top 15.",
+   "noteEn": "Warm afro groove, fresh in the top fifteen.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#12, via BeatTracker, 17.12.)",
+     "sourceUrl": "https://beattracker.com/categories/afro-house/89"
+    }
+   ]
+  },
   {
    "title": "Pjanoo (Club Mix)",
    "artist": "Eric Prydz",
@@ -3117,7 +3202,7 @@
    "source": "Beatport Melodic House & Techno Top 100",
    "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
    "note": "Brunello gleich zweimal in den Top 10.",
-   "noteEn": "Brunello scores twice in the top 10."
+   "noteEn": "Brunello lands in the top 10 twice over."
   },
   {
    "title": "The 11th Hour",
