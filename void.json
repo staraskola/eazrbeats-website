@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-18",
+ "exported": "2026-12-19",
  "tracks": [
+  {
+   "title": "IKARUS",
+   "artist": "Thomas Schumacher, A.D.H.S.",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-19",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#22, via BeatTracker)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Schumacher und A.D.H.S. mit rohem, treibendem Peak-Time-Druck.",
+   "noteEn": "Schumacher and A.D.H.S. go full throttle with a raw peak-time roller.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#22, via BeatTracker)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Sugarcoat",
+   "artist": "Glaskin",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-19",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#19, via BeatTracker)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100",
+   "note": "Dunkler, rollender Groove auf Primal Instinct.",
+   "noteEn": "Dark, rolling groove straight off Primal Instinct.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#19, via BeatTracker)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100"
+    }
+   ]
+  },
+  {
+   "title": "The Beat Rolls",
+   "artist": "O.B.I.",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-19",
+   "source": "Beatport Hard Techno Top 100 (#17, via BeatTracker)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Harter, schneller Kick mit stumpfem Rave-Hook.",
+   "noteEn": "Fast, hard-hitting kick with a blunt rave hook.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#17, via BeatTracker)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    }
+   ]
+  },
   {
    "title": "Turn It Up (Extended Mix)",
    "artist": "Charles D (USA)",
