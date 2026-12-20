@@ -334,6 +334,9 @@
   .site-footer a.soc { color: var(--accent); display: inline-flex; padding: 4px; line-height: 0; transition: filter .2s, transform .2s; }
   .site-footer a.soc:hover { color: var(--accent); filter: drop-shadow(0 0 6px var(--glow)); transform: translateY(-1px); }
   .site-footer a:hover { color: var(--accent); text-shadow: 0 0 6px var(--glow); }
+  .site-footer .foot-credit { margin-top: -10px; font-size: 9px; letter-spacing: 3px; opacity: 0.45; transition: opacity .2s; }
+  .site-footer .foot-credit b { font-weight: 700; }
+  .site-footer .foot-credit:hover { opacity: 1; }
 
   @media (max-width: 600px) {
     .sec { padding: 56px 16px; }
