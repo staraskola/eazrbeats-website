@@ -27,6 +27,10 @@ for vid, title in re.findall(r'<entry>.*?<yt:videoId>(.*?)</yt:videoId>.*?<title
     n = f'{int(m.group(1)):02d}'
     mv = re.search(r'·\s*([^|·]+?)\s*\|', title)
     move = mv.group(1).strip().title() if mv else ''
+    if len(move) > 16:  # long labels wrap over the number on phones: keep the main part
+        parts = [x.strip() for x in re.split(r'\s+(?:\+|&|into|→)\s+', move) if x.strip()]
+        fit = [x for x in parts if len(x) <= 16]
+        move = max(fit, key=len) if fit else move[:16].rstrip()
     eps.setdefault(n, (vid, move))
 
 page = open('index.html', encoding='utf-8').read()
