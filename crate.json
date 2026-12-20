@@ -141,7 +141,7 @@
    "title": "I Want Your Soul",
    "artist": "Armand Van Helden",
    "genre": "house",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-12-18",
    "source": "Beatport House Top 100 (#20, via BeatTracker, 17.12.)",
    "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
@@ -151,6 +151,10 @@
     {
      "source": "Beatport House Top 100 (#20, via BeatTracker, 17.12.)",
      "sourceUrl": "https://beattracker.com/categories/house/5"
+    },
+    {
+     "source": "We Rave You",
+     "sourceUrl": "https://weraveyou.com/2025/12/armand-van-helden-classics-i-want-your-soul-you-dont-know-me-still-feature-on-beatport-charts/"
     }
    ]
   },
@@ -226,7 +230,7 @@
    "title": "Life Is Simple (Move Your Body)",
    "artist": "Marshall Jefferson, Maesic, Salomé Das",
    "genre": "afro-house",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-12-17",
    "source": "Beatport Afro House Top 100 (#22, via BeatTracker, 15.12.)",
    "sourceUrl": "https://beattracker.com/categories/afro-house/89",
@@ -236,6 +240,10 @@
     {
      "source": "Beatport Afro House Top 100 (#22, via BeatTracker, 15.12.)",
      "sourceUrl": "https://beattracker.com/categories/afro-house/89"
+    },
+    {
+     "source": "Beatportal (Maesic's Life Is Simple chart)",
+     "sourceUrl": "https://www.beatportal.com/articles/886397-maesics-life-is-simple-chart"
     }
    ]
   },
@@ -451,7 +459,7 @@
    "title": "Peach",
    "artist": "Vintage Culture, Nariman, Solin",
    "genre": "melodic-house-techno",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-12-14",
    "source": "Beatport Melodic House & Techno Top 100 (#27, via BeatTracker, 13.12.)",
    "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90",
@@ -461,6 +469,14 @@
     {
      "source": "Beatport Melodic House & Techno Top 100 (#27, via BeatTracker, 13.12.)",
      "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    },
+    {
+     "source": "EDMTunes",
+     "sourceUrl": "https://www.edmtunes.com/2026/12/11/vintage-culture-nariman-solin-team-up-on-peach/"
+    },
+    {
+     "source": "RaveJungle",
+     "sourceUrl": "https://www.ravejungle.com/2026/12/09/vintage-culture-nariman-peach-affairs-music/"
     }
    ]
   },
@@ -1520,7 +1536,7 @@
    "title": "Undertone",
    "artist": "Miss Monique, Paradoks",
    "genre": "melodic-house-techno",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-11-27",
    "source": "Beatport Melodic House & Techno Top 100 (#1, via BeatTracker, 26.11.)",
    "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
@@ -1530,6 +1546,10 @@
     {
      "source": "Beatport Melodic House & Techno Top 100 (#1, via BeatTracker, 26.11.)",
      "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    },
+    {
+     "source": "EDMTunes",
+     "sourceUrl": "https://www.edmtunes.com/2026/11/13/paradoks-miss-monique-undertone/"
     }
    ]
   },
