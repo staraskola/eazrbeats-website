@@ -1,6 +1,74 @@
 {
- "exported": "2026-12-19",
+ "exported": "2026-12-20",
  "tracks": [
+  {
+   "title": "ARIA MATH",
+   "artist": "USH",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-20",
+   "source": "Beatport Hard Techno Top 100 (#8, Neueinstieg, via BeatTracker, 19.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Frischer Neueinstieg: kalt, schnell und kompromisslos.",
+   "noteEn": "Fresh chart entry: cold, fast and zero compromise.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#8, Neueinstieg, via BeatTracker, 19.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Can You Hear Me",
+   "artist": "O.B.I.",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-20",
+   "source": "Beatport Hard Techno Top 100 (#22, via BeatTracker, 19.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "O.B.I. legt nach: harter Kick, rufende Stimme.",
+   "noteEn": "O.B.I. goes again: hard kick, calling vocal, pure rave fuel.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#22, via BeatTracker, 19.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Vazio",
+   "artist": "Temudo, Sciahri",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-20",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#23, via BeatTracker, 19.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100",
+   "note": "Tief, rollend und hypnotisch, gemacht für späte Stunden.",
+   "noteEn": "Deep, rolling and hypnotic, built for the late hours.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#23, via BeatTracker, 19.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Limit on Me",
+   "artist": "R136a1, HASYUK",
+   "genre": "melodic-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-20",
+   "source": "Beatport Melodic House & Techno Top 100 (#29, via BeatTracker, 18.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "R136a1 drückt aufs Gas: dunkler, treibender Melodic Techno.",
+   "noteEn": "R136a1 hits the gas: dark, driving melodic techno.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#29, via BeatTracker, 18.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
   {
    "title": "IKARUS",
    "artist": "Thomas Schumacher, A.D.H.S.",
