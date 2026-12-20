@@ -1,6 +1,142 @@
 {
- "exported": "2026-12-18",
+ "exported": "2026-12-20",
  "tracks": [
+  {
+   "title": "United (Aytiwan Remix)",
+   "artist": "Bun Xapa, ÜDORĀ",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-20",
+   "source": "Beatport Afro House Top 100 (#10, via BeatTracker, 18.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Treibender Afro-Groove, schon in den Top 10.",
+   "noteEn": "Driving afro groove, already in the top ten.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#10, via BeatTracker, 18.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Huff",
+   "artist": "Max Pavlov",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-20",
+   "source": "Beatport Afro House Top 100 (#26, via BeatTracker, 18.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Dritter Max-Pavlov-Treffer: luftiger, treibender Afro-Groove.",
+   "noteEn": "A third Max Pavlov entry: airy, driving afro groove.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#26, via BeatTracker, 18.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Sprint",
+   "artist": "Trustee",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-20",
+   "source": "Beatport Latin Electronic Top 100 (#25, via BeatTracker, 18.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Treibender Latin-Groove, frisch in den Top 25.",
+   "noteEn": "Driving Latin groove, fresh in the top 25.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#25, via BeatTracker, 18.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Koko",
+   "artist": "Andor Gabriel, COSTE",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-19",
+   "source": "Beatport Afro House Top 100 (#16, via BeatTracker, 18.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Treibender Afro-Groove, frisch in den Top 20.",
+   "noteEn": "Driving afro groove, fresh in the top 20.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#16, via BeatTracker, 18.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Here In My Arms (Enjoy The Silence)",
+   "artist": "Armin van Buuren, Silver Panda",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-19",
+   "source": "Beatport Melodic House & Techno Top 100 (#30, via BeatTracker, 17.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Depeche-Mode-Cover wird zum warmen Melodic-House-Trip.",
+   "noteEn": "A Depeche Mode cover turned warm melodic house trip.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#30, via BeatTracker, 17.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "La Banda",
+   "artist": "Flagrant Drvms",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-19",
+   "source": "Beatport Latin Electronic Top 100 (#15, via BeatTracker, 18.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Flagrant Drvms wieder da: perkussiver Latin-Banger.",
+   "noteEn": "Flagrant Drvms is back with a percussive Latin banger.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#15, via BeatTracker, 18.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "DESEANDO",
+   "artist": "INVT",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-19",
+   "source": "Beatport Latin Electronic Top 100 (#16, via BeatTracker, 18.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "INVT mit zweitem Latin-Groove, frisch in den Top 20.",
+   "noteEn": "INVT serves a second Latin groove, fresh in the top 20.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#16, via BeatTracker, 18.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Lambrusco Please",
+   "artist": "Simon Kidzoo",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-19",
+   "source": "Beatport House Top 100 (#17, via BeatTracker, 18.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "Spritziger House-Groove, frisch in den Top 20.",
+   "noteEn": "A fizzy house groove, fresh in the top 20.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#17, via BeatTracker, 18.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    }
+   ]
+  },
   {
    "title": "Baby",
    "artist": "Afrokillerz",
