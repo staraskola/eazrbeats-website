@@ -710,7 +710,7 @@ soundcheck_sec = (f'''
   </section>
 ''') if SOUNDCHECK else ''
 # Immersive page: fixed WebGL magma (embers.js) + a slow descent IGNITE -> GATHER -> GLOW -> STREAM.
-# Sound: "Fire in the Soul" by DreamsMaker (Pixabay Content License), loops after the first tap.
+# No background music (removed 21.12.2026, Noah): the magma pulses on a soft heartbeat.
 embers = f'''<canvas id="world" aria-hidden="true"></canvas>
 <div class="emx-heat" aria-hidden="true"></div>
 <div class="emx-sub"><a href="live" data-i18n="emBack">← ALLE LIVE-REIHEN</a><span class="temp">HEAT <b id="temp">0600</b> °C</span></div>
@@ -784,7 +784,6 @@ embers = f'''<canvas id="world" aria-hidden="true"></canvas>
   </div>
 </div>
 <a class="emx-tix" id="tixfab" href="{EVENTBRITE}" target="_blank" rel="noopener" data-i18n="emTixFab">TICKETS ↗</a>
-<button class="emx-snd" id="snd" type="button" aria-pressed="false"><i aria-hidden="true"><b></b><b></b><b></b></i><span id="sndl">TAP FOR SOUND</span></button>
 '''
 
 # ---------------- live (overview of all live series, /live) ----------------
