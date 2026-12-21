@@ -1,6 +1,74 @@
 {
- "exported": "2026-12-20",
+ "exported": "2026-12-21",
  "tracks": [
+  {
+   "title": "It's Real",
+   "artist": "Henri Bergmann, Bittermind",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-21",
+   "source": "Beatport Melodic House & Techno Top 100 (#28, via BeatTracker, 19.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Warmer Melodic-House-Groove von Henri Bergmann.",
+   "noteEn": "Warm melodic house groove from Henri Bergmann.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#28, via BeatTracker, 19.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Dassam",
+   "artist": "SŸX (FR)",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-21",
+   "source": "Beatport Afro House Top 100 (#14, via BeatTracker, 19.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Französischer Afro-Groove, frisch in den Top 15.",
+   "noteEn": "French afro groove, fresh in the top fifteen.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#14, via BeatTracker, 19.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "La Verdolaga (feat. Totó La Momposina)",
+   "artist": "HUGEL, Totó La Momposina",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-21",
+   "source": "Beatport Afro House Top 100 (#24, via BeatTracker, 19.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "HUGEL trifft Kolumbiens Folk-Legende Totó La Momposina.",
+   "noteEn": "HUGEL meets Colombian folk legend Totó La Momposina.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#24, via BeatTracker, 19.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Banda",
+   "artist": "WOST",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-21",
+   "source": "Beatport Latin Electronic Top 100 (#18, via BeatTracker, 19.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Perkussiver Latin-Groove von WOST, frisch im Chart.",
+   "noteEn": "Percussive Latin groove from WOST, fresh in the chart.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#18, via BeatTracker, 19.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
   {
    "title": "United (Aytiwan Remix)",
    "artist": "Bun Xapa, ÜDORĀ",
