@@ -1,4 +1,4 @@
-// /embers: ring tunnel background (as in the EMBERS 001 flythrough reel), HEAT counter. Markup in tools/gen_pages.py, styles in embers.css.
+// /embers: ring tunnel background with crowd silhouettes (as in the EMBERS 001 flythrough reel), HEAT counter. Markup in tools/gen_pages.py, styles in embers.css.
 (()=>{
 /* Background: the ring tunnel from the flythrough reel (v9, no floor). Scrolling flies you forward through the rings,
    every 8th ring is a gate with turning segments. A soft 126 BPM heartbeat sends a light wave through the tunnel.
@@ -11,7 +11,7 @@ if(!gl){cv.style.background='radial-gradient(circle at 50% 45%,#3a1204,#050302 6
 const NR=26,SP=4.25,GATE=8;
 const VS='attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
 const FS=`precision highp float;
-uniform vec2 R;uniform float cam,t,bp,kick,F,glow;
+uniform vec2 R;uniform float cam,t,bp,kick,F,glow,cOn;uniform sampler2D C;
 #define NR ${NR}
 const float SP=${SP.toFixed(2)};const float RR=3.0;
 vec2 P(float s){return vec2(sin(s*.035)*1.3+sin(s*.011)*.6,sin(s*.045)*.35);}   // the tunnel winds gently left/right
@@ -58,13 +58,36 @@ void main(){
   // ACES-ish tone map, keeps the orange saturated
   c*=.92;c=clamp((c*(2.51*c+.03))/(c*(2.43*c+.59)+.14),0.,1.);
   float v=smoothstep(1.25,.2,length(p*vec2(.85,1.)));
-  gl_FragColor=vec4(c*mix(.55,1.,v)*(.55+.45*glow),1.);   // a bit calmer once you scroll into the text
+  c*=mix(.55,1.,v)*(.55+.45*glow);   // a bit calmer once you scroll into the text
+  // CROWD (as in the flythrough reel v10): blurred backlit silhouettes in 3 rows along the bottom edge,
+  // black with a thin orange rim, only a soft bob on the beat. Texture channels r/g/b = back/middle/front row.
+  float hc=min(.34*R.y,R.x/1.125*.75);vec2 tc=vec2(gl_FragCoord.x/(hc*1.125),gl_FragCoord.y/hc);
+  if(cOn>0.&&tc.y<1.){
+    tc.x=abs(fract(tc.x*.5)*2.-1.);                                   // mirrored, so wide screens get a seamless row
+    vec3 lc=vec3(1.,.42,.08);
+    c+=lc*exp(-pow((tc.y-.62)*3.,2.))*.16*(1.+kick*.5)*cOn;           // haze behind the heads
+    float env=.5-.5*cos(6.2831853*bp);
+    for(int k=0;k<3;k++){float fk=float(k)+1.;
+      float hgt=clamp((tc.y-(k==0?.473:k==1?.355:.199))/.16,0.,1.);
+      float jp=.5+.5*sin(tc.x*(23.+fk*5.)+fk*1.7);
+      vec2 q=vec2(tc.x,tc.y+env*(.004+fk*.002)*(.35+kick*.9)*jp*(.3+.7*hgt));vec2 q2=q+vec2(0.,.0016+fk*.0008);
+      vec4 A=texture2D(C,q),B=texture2D(C,q2);
+      float m=k==0?A.r:k==1?A.g:A.b,mu=k==0?B.r:k==1?B.g:B.b;
+      float rim=clamp((m-mu)*2.5,0.,1.)*(fk>1.5?1.:.4);
+      vec3 sil=lc*(.035-fk*.008)+vec3(.012,.005,.002)*(3.-fk);
+      c=mix(c,sil+lc*rim*.55*(.8+kick*.4),m*cOn);}
+  }
+  gl_FragColor=vec4(c,1.);
 }`;
 function sh(type,src){const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(s);return s}
 const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);gl.useProgram(pr);
 const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
 const al=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(al);gl.vertexAttribPointer(al,2,gl.FLOAT,false,0,0);
-const U={};['R','cam','t','bp','kick','F','glow'].forEach(n=>U[n]=gl.getUniformLocation(pr,n));
+const U={};['R','cam','t','bp','kick','F','glow','cOn','C'].forEach(n=>U[n]=gl.getUniformLocation(pr,n));
+let cOn=0;{const tx=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tx);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,1,1,0,gl.RGB,gl.UNSIGNED_BYTE,new Uint8Array([0,0,0]));
+  for(const [p,v] of [[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]])gl.texParameteri(gl.TEXTURE_2D,p,v);
+  const im=new Image();im.onload=()=>{gl.bindTexture(gl.TEXTURE_2D,tx);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);cOn=1;if(reduce)requestAnimationFrame(frame)};im.src='embers-crowd.jpg';
+  gl.uniform1i(U.C,0);}
 function size(){const d=Math.min(devicePixelRatio||1,1.5);cv.width=Math.round(innerWidth*d);cv.height=Math.round(innerHeight*d);gl.viewport(0,0,cv.width,cv.height)}
 size();addEventListener('resize',size);
 const root=document.documentElement.style;const BEAT=60/126;const DEPTH=SP*GATE*6;   // whole page = 6 gates deep
@@ -76,7 +99,7 @@ function frame(now){
   const bp=reduce?.5:(t%BEAT)/BEAT,kick=reduce?0:Math.pow(1-bp,4)*.6;
   const portrait=cv.height>cv.width;
   gl.uniform2f(U.R,cv.width,cv.height);gl.uniform1f(U.cam,camS);gl.uniform1f(U.t,t);gl.uniform1f(U.bp,bp);gl.uniform1f(U.kick,kick);
-  gl.uniform1f(U.F,(portrait?.83:.62)/(1+Math.min(Math.abs(camV),40)*.004));gl.uniform1f(U.glow,1-.3*Math.min(1,Math.max(0,(scrollF-.02)/.1)));   // a little wider when you fly fast
+  gl.uniform1f(U.F,(portrait?.83:.62)/(1+Math.min(Math.abs(camV),40)*.004));gl.uniform1f(U.cOn,cOn);gl.uniform1f(U.glow,1-.3*Math.min(1,Math.max(0,(scrollF-.02)/.1)));   // a little wider when you fly fast
   gl.drawArrays(gl.TRIANGLES,0,3);
   root.setProperty('--k',kick.toFixed(3));
   if(!reduce)requestAnimationFrame(frame);
