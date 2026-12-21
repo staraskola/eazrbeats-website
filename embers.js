@@ -1,4 +1,4 @@
-// /embers: WebGL magma background, HEAT counter and the sound loop. Markup in tools/gen_pages.py, styles in embers.css.
+// /embers: WebGL magma background (soft heartbeat pulse, no audio) and HEAT counter. Markup in tools/gen_pages.py, styles in embers.css.
 (()=>{
 /* Background: the real ember texture from the poster as slowly flowing magma (WebGL).
    It breathes, flows, heat waves wander through it, it flares on every kick and flashes on the drop. */
@@ -87,49 +87,12 @@ function onScroll(){const max=document.documentElement.scrollHeight-innerHeight;
   tEl.textContent=String(Math.round(600+scrollF*600)).padStart(4,'0');foot.classList.toggle('on',scrollF>.97);}
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 })();
-/* Sound: "Fire in the Soul" by DreamsMaker (Pixabay Content License), looped. The background reads a pre-computed beat grid
-   (126.41 BPM, kick strength per beat) so the magma flares exactly on the track's kicks and calms down in its breaks. */
-(()=>{
-  const BEAT=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.01, 0.0, 0.01, 0.0, 0.0, 0.01, 0.01, 0.01, 0.01, 0.02, 0.03, 0.07, 0.09, 0.1, 0.41, 0.24, 0.15, 0.02, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.01, 0.01, 0.01, 0.0, 0.0, 0.0, 0.0, 0.01, 0.01, 0.0, 0.0, 0.01, 0.0, 0.0, 0.0, 0.01, 0.01, 0.01, 0.0, 0.0, 0.0, 0.01, 0.2, 0.15, 0.04, 0.06, 0.04, 0.02, 0.01, 0.04, 0.01, 0.01, 0.01, 0.03, 0.02, 0.01, 0.01, 0.04, 0.02, 0.02, 0.01, 0.03, 0.02, 0.01, 0.01, 0.02, 0.01, 0.01, 0.01, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.55, 0.66, 0.52, 0.61, 0.55, 0.78, 0.55, 0.8, 0.57, 0.8, 0.48, 0.85, 0.45, 0.81, 0.5, 0.85, 0.43, 0.84, 0.47, 0.76, 0.42, 0.8, 0.42, 0.81, 0.42, 0.72, 0.45, 0.76, 0.39, 0.7, 0.06, 0.01, 0.44, 0.64, 0.41, 0.63, 0.35, 0.65, 0.36, 0.56, 0.32, 0.45, 0.3, 0.42, 0.41, 0.57, 0.62, 0.78, 0.8, 0.86, 0.92, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.05, 0.01, 0.02, 0.01, 0.01, 0.0, 0.0, 0.0, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.01, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.53, 0.28, 0.08, 0.01, 0.0, 0.0, 0.0, 0.0, 0.52, 0.27, 0.09, 0.01, 0.01, 0.0, 0.0, 0.0, 0.51, 0.26, 0.07, 0.01, 0.0, 0.0, 0.0, 0.0, 0.45, 0.24, 0.06, 0.01, 0.0, 0.0, 0.0, 0.63, 0.74, 0.82, 0.9, 0.91, 1.0, 1.0, 0.03, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.95, 0.88, 0.77, 0.79, 0.74, 0.69, 0.63, 0.0, 0.7, 0.7, 0.66, 0.66, 0.67, 0.67, 0.62, 0.1, 0.64, 0.62, 0.62, 0.56, 0.62, 0.68, 0.6, 0.66, 0.57, 0.66, 0.54, 0.73, 0.52, 0.71, 0.48, 0.74, 0.46, 0.7, 0.42, 0.73, 0.47, 0.69, 0.44, 0.7, 0.46, 0.72, 0.42, 0.7, 0.41, 0.62, 0.38, 0.54, 0.22, 0.28, 0.18, 0.23, 0.15, 0.2, 0.12, 0.2, 0.07, 0.21, 0.08, 0.16, 0.13, 0.3, 0.33, 0.39, 0.43, 0.48, 0.63, 0.6, 0.66, 0.85, 0.83, 0.98, 0.99, 1.0, 0.96, 0.98, 1.0, 0.98, 0.99, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.63, 0.58, 0.56, 0.58, 0.59, 0.58, 0.59, 0.54, 0.56, 0.55, 0.56, 0.65, 0.49, 0.69, 0.52, 0.73, 0.46, 0.73, 0.49, 0.72, 0.47, 0.69, 0.44, 0.77, 0.43, 0.71, 0.06, 0.04, 0.44, 0.72, 0.41, 0.69, 0.38, 0.71, 0.36, 0.54, 0.37, 0.64, 0.34, 0.55, 0.33, 0.51, 0.3, 0.49, 0.28, 0.46, 0.27, 0.45, 0.29, 0.44, 0.42, 0.57, 0.59, 0.6, 0.7, 0.75, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],BPM=126.41,T0=0.064,BEAT_S=60/BPM;
-  const CLAP=[0.0,0.0,0.01,0.09,0.01,0.0,0.0,0.0,0.04,0.0,0.0,0.0,0.06,0.0,0.0,0.0,0.07,0.0,0.09,0.46,0.46,0.71,0.53,0.66,0.16,0.51,0.2,0.48,0.53,0.59,0.71,0.44,0.01,0.13,0.11,0.06,0.01,0.13,0.08,0.0,0.0,0.09,0.06,0.17,0.0,0.03,0.05,0.0,0.0,0.0,0.82,0.0,0.0,0.0,0.14,0.0,0.0,0.0,0.04,0.0,0.0,0.22,0.0,0.37,0.39,0.62,0.39,0.39,0.6,0.74,0.55,0.92,0.51,0.56,0.63,0.44,0.18,0.0,0.12,0.01,0.0,0.0,0.02,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.08,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.0,0.39,0.54,0.32,0.41,0.23,0.06,0.56,0.12,0.71,0.45,0.85,0.4,0.88,0.45,0.66,0.24,0.87,0.48,0.78,0.35,0.73,0.54,0.69,0.22,0.12,0.01,0.15,0.08,0.04,0.03,0.01,0.05,0.0,0.0,0.6,1.0,1.0,0.97,1.0,1.0,1.0,1.0,0.76,1.0,1.0,0.99,1.0,0.79,1.0,1.0,0.71,1.0,0.47,0.01,0.0,0.0,0.0,0.0,0.01,0.0,0.0,0.39,0.0,0.07,0.04,0.01,0.0,0.04,0.14,0.0,0.0,0.43,0.13,0.08,0.03,0.0,0.09,0.07,0.11,0.06,0.13,0.12,0.11,0.27,0.02,0.13,0.07,0.12,0.1,0.09,0.16,0.29,0.1,0.03,0.11,0.09,0.0,0.04,0.02,0.22,0.06,0.0,0.0,0.0,0.0,0.02,0.05,0.24,0.1,0.01,0.0,0.0,0.1,0.03,0.09,0.03,0.01,0.01,1.0,0.0,0.35,0.11,0.0,0.05,0.01,0.06,1.0,1.0,1.0,0.84,1.0,0.47,0.06,0.07,0.0,0.03,0.01,0.0,0.01,0.0,0.0,0.0,0.01,0.02,0.12,0.35,0.39,0.81,0.57,0.64,0.59,0.53,0.4,0.61,0.62,0.94,0.74,0.79,0.31,0.68,0.27,0.7,0.33,0.45,0.3,0.01,0.42,0.04,0.6,0.11,0.36,0.27,0.41,0.36,0.44,0.26,0.4,0.14,0.33,0.2,0.41,0.31,0.33,0.31,0.09,0.02,0.07,0.0,0.11,0.03,0.0,0.0,0.11,0.0,0.71,0.85,0.33,0.45,0.33,0.31,0.46,0.44,0.4,0.47,0.42,0.27,0.4,0.4,0.53,0.5,0.34,0.09,0.08,0.06,0.03,0.01,0.04,0.01,0.0,0.01,0.0,0.18,0.03,0.0,0.0,0.0,0.0,0.43,0.0,0.54,0.53,0.64,0.33,0.15,0.86,0.41,0.77,0.38,0.42,0.24,0.41,0.21,0.36,0.17,0.0,0.59,0.49,0.67,0.38,0.47,0.39,0.54,0.29,0.55,0.5,0.72,0.37,0.54,0.57,0.46,0.03,0.37,0.29,0.19,0.2,0.12,0.0,0.05,0.0,0.0,0.0,0.0,0.08,0.69,0.84,0.96,0.98,0.88,1.0,0.79,1.0,0.86,0.78,1.0,0.88,0.94,1.0,0.74,0.93,0.0,0.0,0.0,0.0,0.0,0.0]; // clap/percussion strength per beat (1.2-6 kHz onsets)
-  const BUILD=[[65.1,77.9],[108.8,116.3],[145.3,153.8],[178.5,186.1]],DROP=[49,116.4,159.5]; // seconds: risers and the drops they lead into
-  const VOC=[[15.2,30.2],[78,93]]; // seconds: the vocal part where the magma stays still (times from Noah)
-  const btn=document.getElementById('snd'),lbl=document.getElementById('sndl');
-  let ctx=null,buf=null,src=null,gain=null,on=false,startAt=0,loading=null,quiet=0,lastIdx=-1;
-  try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
-  function load(){if(loading)return loading;lbl.textContent='LOADING …';
-    loading=fetch('embers-fire-in-the-soul.mp3').then(r=>r.arrayBuffer()).then(ab=>new Promise((ok,no)=>ctx.decodeAudioData(ab,ok,no))).then(b=>{buf=b;return b});return loading}
-  window.__emAudio=()=>{if(!on||!src)return null;const lat=(ctx.outputLatency||0)+(ctx.baseLatency||0); // what you see must match what you hear, not what the audio engine is already computing
-    const pos=((ctx.currentTime-lat-startAt)%buf.duration+buf.duration)%buf.duration-T0;if(pos<0)return null;
-    const i=Math.floor(pos/BEAT_S),voc=VOC.some(([a,b])=>pos+T0>=a&&pos+T0<b),k=voc?0:Math.max(BEAT[i]??0,(CLAP[i]??0)*.8);
-    if(i!==lastIdx){const nx=Math.max(BEAT[i+1]??0,(CLAP[i+1]??0)*.8);quiet=(k<.3||nx<.3)?quiet+1:0;lastIdx=i} // single kicks pulse, but only a running groove counts as the beat coming back (flash)
-    const tt=pos+T0;let bd=0;for(const [a,b] of BUILD)if(tt>=a&&tt<b){const q=(tt-a)/(b-a);bd=q*q}
-    let da=9;for(const d of DROP)if(tt>=d&&tt-d<da)da=tt-d;
-    return {ph:(pos/BEAT_S)%1,brk:quiet>=6,k:k,voc:voc,bd:bd,da:da}};
-  async function start(){
-    if(!ctx){const AC=window.AudioContext||window.webkitAudioContext;if(!AC){lbl.textContent='NO AUDIO';return}ctx=new AC();gain=ctx.createGain();gain.gain.value=0;gain.connect(ctx.destination)}
-    ctx.resume();on=true;btn.classList.add('on');btn.setAttribute('aria-pressed','true');
-    try{await load()}catch(e){lbl.textContent='NO AUDIO';on=false;return}
-    if(!on)return;
-    if(!src){src=ctx.createBufferSource();src.buffer=buf;src.loop=true;src.connect(gain);startAt=ctx.currentTime+.05;src.start(startAt)}
-    gain.gain.cancelScheduledValues(ctx.currentTime);gain.gain.setValueAtTime(gain.gain.value,ctx.currentTime);gain.gain.linearRampToValueAtTime(.85,ctx.currentTime+3);
-    lbl.textContent='SOUND ON';}
-  function stop(){on=false;if(ctx&&gain){gain.gain.cancelScheduledValues(ctx.currentTime);gain.gain.setValueAtTime(gain.gain.value,ctx.currentTime);gain.gain.linearRampToValueAtTime(0,ctx.currentTime+.6);
-    setTimeout(()=>{if(!on)ctx.suspend()},700)}
-    btn.classList.remove('on');btn.setAttribute('aria-pressed','false');lbl.textContent='SOUND OFF';}
-  let touched=false;
-  btn.addEventListener('click',e=>{e.stopPropagation();touched=true;on?stop():start()});
-  const first=e=>{if(touched)return;touched=true;if(!e.target.closest('a,input,button'))start();removeEventListener('pointerdown',first,true);removeEventListener('keydown',first,true)};
-  addEventListener('pointerdown',first,true);addEventListener('keydown',first,true);
-})();
-
 // SOUNDCHECK reel: muted loop (picture only), plays only while on screen. Sound only via YouTube,
 // and YouTube loads only after a click on the play button (click-to-load, DSGVO).
 (()=>{
   const vid=document.querySelector('.sc-video');if(!vid)return;
   const fr=vid.closest('.sc-frame'),play=fr.querySelector('.sc-play');
   play.addEventListener('click',e=>{e.stopPropagation();
-    const snd=document.getElementById('snd');if(snd&&snd.classList.contains('on'))snd.click(); // page loop off, the reel brings its own sound
     const f=document.createElement('iframe');
     f.src='https://www.youtube-nocookie.com/embed/'+fr.dataset.yt+'?autoplay=1&playsinline=1&rel=0&loop=1&playlist='+fr.dataset.yt;
     f.title='EMBERS 001 Soundcheck';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
