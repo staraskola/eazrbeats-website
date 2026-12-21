@@ -5,19 +5,32 @@
 #   python3 tools/rtl_sync.py
 # Titles must look like "... · <move> | Road to Live 18". Move names already on the page
 # are kept, so hand-picked names (e.g. "Synth Swap") are never overwritten.
-import html, io, os, re, sys, urllib.request
+import html, io, os, re, sys, time, urllib.error, urllib.request
 
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 FEED = 'https://www.youtube.com/feeds/videos.xml?channel_id=UCbd9-ZZ9XDksKbIEqoGHydg'
 SHOW = 5
 REPOSTS = {'09': 'CELE'}  # artist reposts: small tag on the card (only with Noah's OK)
 
-def get(url):
+def get(url, tries=4):
+    # YouTube's feed answers 503/429 now and then; retry with backoff before giving up.
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (rtl-sync)'})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read()
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except (urllib.error.URLError, TimeoutError) as e:
+            if i == tries - 1:
+                raise
+            print(f'retry {i + 1} for {url}: {e}', file=sys.stderr)
+            time.sleep(15 * (i + 1))
 
-feed = get(FEED).decode('utf-8')
+try:
+    feed = get(FEED).decode('utf-8')
+except (urllib.error.URLError, TimeoutError) as e:
+    # Feed down: nothing to sync this round, the next scheduled run picks it up. Don't fail the job.
+    print(f'::warning::YouTube feed not reachable ({e}), skipping this run')
+    sys.exit(0)
 eps = {}
 for vid, title in re.findall(r'<entry>.*?<yt:videoId>(.*?)</yt:videoId>.*?<title>(.*?)</title>', feed, re.S):
     title = html.unescape(title)
