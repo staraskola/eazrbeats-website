@@ -1,6 +1,74 @@
 {
- "exported": "2026-12-20",
+ "exported": "2026-12-21",
  "tracks": [
+  {
+   "title": "No Silence",
+   "artist": "SUDO",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-21",
+   "source": "Beatport Peak Time / Driving Top 100 (#11, +16, via BeatTracker, 20.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Frisch auf Drumcode: treibend, dicht und ohne Atempause.",
+   "noteEn": "Fresh on Drumcode: driving, dense and no room to breathe.",
+   "confirmations": [
+    {
+     "source": "Beatport Peak Time / Driving Top 100 (#11, +16, via BeatTracker, 20.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Elevate",
+   "artist": "LUSU",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-21",
+   "source": "Beatport Peak Time / Driving Top 100 (#18, +57, via BeatTracker, 20.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Steiler Aufstieg: rollender Drumcode-Peak-Time-Druck.",
+   "noteEn": "Big jump: rolling Drumcode peak-time pressure.",
+   "confirmations": [
+    {
+     "source": "Beatport Peak Time / Driving Top 100 (#18, +57, via BeatTracker, 20.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "TIKA",
+   "artist": "Argy, Omiki",
+   "genre": "melodic-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-21",
+   "source": "Beatport Melodic House & Techno Top 100 (#14, +41, via BeatTracker, 20.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Dunkle Melodien, harter Kick: Argy trifft Omikis Psy-Energie.",
+   "noteEn": "Dark melodies, heavy kick: Argy meets Omiki's psy energy.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#14, +41, via BeatTracker, 20.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Anywhere",
+   "artist": "SOLYD",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-21",
+   "source": "Beatport Hard Techno Top 100 (#16, +25, via BeatTracker, 20.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Schnell steigend: harter Kick, rave-lastige Lead.",
+   "noteEn": "Climbing fast: hard kick, ravey lead.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#16, +25, via BeatTracker, 20.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    }
+   ]
+  },
   {
    "title": "ARIA MATH",
    "artist": "USH",
