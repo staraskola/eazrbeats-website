@@ -709,7 +709,7 @@ soundcheck_sec = (f'''
     <p class="sc-note" data-i18n="emScNote"></p>
   </section>
 ''') if SOUNDCHECK else ''
-# Immersive page: fixed WebGL magma (embers.js) + a slow descent IGNITE -> GATHER -> GLOW -> STREAM.
+# Immersive page: fixed WebGL ring tunnel (embers.js, as in the flythrough reel) + a slow descent IGNITE -> GATHER -> GLOW -> STREAM.
 # No background music (removed 21.12.2026, Noah): the magma pulses on a soft heartbeat.
 embers = f'''<canvas id="world" aria-hidden="true"></canvas>
 <div class="emx-heat" aria-hidden="true"></div>

@@ -1,6 +1,6 @@
-/* /embers: immersive page. One fixed WebGL world (the poster's ember texture as breathing, flowing magma)
-   behind a slow vertical descent: IGNITE -> GATHER -> GLOW -> STREAM. Sound: "Fire in the Soul" (Pixabay
-   Content License) with a pre-computed beat grid. Everything is scoped to .emx so the rest of the site is untouched. */
+/* /embers: immersive page. One fixed WebGL world (the ring tunnel from the EMBERS 001 flythrough reel; scrolling
+   flies you through it) behind a slow vertical descent: IGNITE -> GATHER -> GLOW -> STREAM. No background music.
+   Everything is scoped to .emx so the rest of the site is untouched. */
 body[data-page="embers"]{--bg:#050403;--core:#FFE7C2;--glut:#FF7A1F;--red:#C42A0A;--deep:#5A0F02;--muted:#9A7A62;--line:rgba(255,122,31,.22);--mono:"Space Mono",ui-monospace,Menlo,monospace;background:#050403;overflow-x:hidden}
 body[data-page="embers"] main{position:static}
 /* header fully opaque here: the glowing outline headings would otherwise shine through it while scrolling */
