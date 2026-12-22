@@ -1,6 +1,74 @@
 {
- "exported": "2026-12-21",
+ "exported": "2026-12-22",
  "tracks": [
+  {
+   "title": "Heartbeat",
+   "artist": "Devid Dega",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-22",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#13)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Frischer Drumcode-Treiber mit pulsierendem Kick.",
+   "noteEn": "Fresh Drumcode roller with a pulsing kick.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#13)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Monolith",
+   "artist": "Mattia Saviolo",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-22",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#15)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Massiver, kantiger Peak-Time-Techno auf Drumcode.",
+   "noteEn": "Massive, angular peak-time weapon on Drumcode.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#15)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Freaky Beats",
+   "artist": "Dropfirst",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-22",
+   "source": "Beatport Hard Techno Top 100 (#21)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Schneller Hard-Techno-Stampfer, frisch eingestiegen.",
+   "noteEn": "Fast hard techno stomper, climbing fast.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#21)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Inverted",
+   "artist": "Nizre",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-22",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#27)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100",
+   "note": "Tiefer, hypnotischer Loop für die späten Stunden.",
+   "noteEn": "Deep, hypnotic loop for the late hours.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#27)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100"
+    }
+   ]
+  },
   {
    "title": "No Silence",
    "artist": "SUDO",
