@@ -1,6 +1,125 @@
 {
- "exported": "2026-12-21",
+ "exported": "2026-12-22",
  "tracks": [
+  {
+   "title": "Side Effect (Extended Mix)",
+   "artist": "Andrea Oliva, SiiNA",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-22",
+   "source": "Beatport Melodic House & Techno Top 100 (#30, 21.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Groovig, mit Vocal-Hook zum Mitnicken.",
+   "noteEn": "Groovy roller with a vocal hook that sticks.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#30, 21.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Conscience (feat. Tekitha) (MEDUZA & Ale de Tuglie Extended Remix)",
+   "artist": "Armand Van Helden, Tekitha, MEDUZA, Ale de Tuglie",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-22",
+   "source": "Beatport House Top 100 (#16, via BeatTracker, 21.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "Van-Helden-Klassiker neu gemixt von MEDUZA, treibt direkt.",
+   "noteEn": "A Van Helden classic remixed by MEDUZA, pure drive.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#16, via BeatTracker, 21.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    }
+   ]
+  },
+  {
+   "title": "The Unknown (Extended Mix)",
+   "artist": "Miss Monique",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-22",
+   "source": "Beatport Melodic House & Techno Top 100 (#24, 21.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Schwebender Melodic-House-Groove von Miss Monique.",
+   "noteEn": "Floaty melodic house groove from Miss Monique.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#24, 21.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Dame Tu Ritmo",
+   "artist": "Moody Hertz, Frank Vite",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-22",
+   "source": "Beatport Latin Electronic Top 100 (#13, via BeatTracker, 21.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Perkussiver Latin-Groove, frisch in den Top 15.",
+   "noteEn": "Percussive Latin groove, fresh in the top fifteen.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#13, via BeatTracker, 21.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "TOO COOL TO BE CARELESS (Extended Mix)",
+   "artist": "PAWSA",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-22",
+   "source": "Beatport House Top 100 (#30, via BeatTracker, 21.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "PAWSA bleibt lässig-groovy, frisch in den Top 30.",
+   "noteEn": "PAWSA stays cool and groovy, fresh in the top 30.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#30, via BeatTracker, 21.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Tlaloc",
+   "artist": "Quinema",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-22",
+   "source": "Beatport Latin Electronic Top 100 (#17, via BeatTracker, 21.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Zweiter Quinema-Treffer: treibender Latin-Groove.",
+   "noteEn": "A second Quinema entry: driving Latin groove.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#17, via BeatTracker, 21.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Catch My Love",
+   "artist": "Sincerely, Manolo",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-22",
+   "source": "Beatport Afro House Top 100 (#28, via BeatTracker, 20.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Warmer Afro-Groove, frisch in den Top 30 gerutscht.",
+   "noteEn": "Warm afro groove, fresh in the top 30.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#28, via BeatTracker, 20.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
   {
    "title": "It's Real",
    "artist": "Henri Bergmann, Bittermind",
