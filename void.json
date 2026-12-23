@@ -1,6 +1,74 @@
 {
- "exported": "2026-12-22",
+ "exported": "2026-12-23",
  "tracks": [
+  {
+   "title": "Ignition",
+   "artist": "Eddy D'Amato",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-23",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#12)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Zündender Peak-Time-Treiber, steigt schnell im Chart.",
+   "noteEn": "Peak-time igniter climbing fast up the chart.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#12)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Backstage",
+   "artist": "SAMDMA",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-23",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#20)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Neuer Drumcode-Roller, straff und dunkel.",
+   "noteEn": "Fresh Drumcode roller, tight and dark.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#20)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "TIKTAK (Schranz Mix)",
+   "artist": "Joanna Coelho",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-23",
+   "source": "Beatport Hard Techno Top 100 (#23)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Schranz-Hämmerer mit tickendem Loop.",
+   "noteEn": "Schranz hammer built on a ticking loop.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#23)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    }
+   ]
+  },
+  {
+   "title": "OG Hymn (Club Mix)",
+   "artist": "In Verruf",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-23",
+   "source": "Beatport Hard Techno Top 100 (#24)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Harte Rave-Hymne aus dem KRACH-Lager.",
+   "noteEn": "Hard rave anthem straight out of the KRACH camp.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#24)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    }
+   ]
+  },
   {
    "title": "Heartbeat",
    "artist": "Devid Dega",
