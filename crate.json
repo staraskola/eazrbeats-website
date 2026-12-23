@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-22",
+ "exported": "2026-12-23",
  "tracks": [
+  {
+   "title": "Shawty (Low Low Low)",
+   "artist": "Alok, Cat Dealers",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-23",
+   "source": "Beatport Melodic House & Techno Top 100 (#10, via BeatTracker, 21.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Bouncy House-Banger von Alok und Cat Dealers.",
+   "noteEn": "A bouncy house banger from Alok and Cat Dealers.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#10, via BeatTracker, 21.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Pura Felicidad",
+   "artist": "Annie Sollange, Heifez",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-23",
+   "source": "Beatport Afro House Top 100 (#25, via BeatTracker, 21.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Fröhlicher Afro-Groove mit spanischem Vocal-Titel.",
+   "noteEn": "Upbeat afro groove with a joyful Spanish vocal title.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#25, via BeatTracker, 21.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Ma Tnsani (Yalla Habibi)",
+   "artist": "Vanco, AYA.SYSTEM",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-23",
+   "source": "Beatport Afro House Top 100 (#28, via BeatTracker, 21.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Orientalischer Afro-Groove, Yalla-Habibi-Vibe von Vanco.",
+   "noteEn": "Middle-Eastern-flavored afro groove, Vanco's Yalla Habibi vibe.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#28, via BeatTracker, 21.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
   {
    "title": "Side Effect (Extended Mix)",
    "artist": "Andrea Oliva, SiiNA",
