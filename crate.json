@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-23",
+ "exported": "2026-12-24",
  "tracks": [
+  {
+   "title": "Badman Sound",
+   "artist": "Akami, CAMPANINI, AL-GARB",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-24",
+   "source": "Beatport Afro House Top 100 (#20, via BeatTracker, 23.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Fieser Afro-Bass-Groove, frisch in den Top 20.",
+   "noteEn": "Nasty afro bass groove, fresh in the top twenty.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#20, via BeatTracker, 23.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Falling",
+   "artist": "Dyzen, Orsay, Amour Propre",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-24",
+   "source": "Beatport Melodic House & Techno Top 100 (#26, via BeatTracker, 23.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Dyzen zurück: groovy-melancholischer Melodic-Groove.",
+   "noteEn": "Dyzen's back with a groovy, wistful melodic house cut.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#26, via BeatTracker, 23.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Viva Colombia 2026",
+   "artist": "Namito, Chris Zippel",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-24",
+   "source": "Beatport Latin Electronic Top 100 (#22, via BeatTracker, 23.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Alter Latin-Export-Hit von Namito, frisch neu aufgelegt.",
+   "noteEn": "Namito's Latin export classic, freshly rereleased.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#22, via BeatTracker, 23.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
   {
    "title": "Shawty (Low Low Low)",
    "artist": "Alok, Cat Dealers",
