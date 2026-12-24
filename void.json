@@ -1,6 +1,91 @@
 {
- "exported": "2026-12-23",
+ "exported": "2026-12-24",
  "tracks": [
+  {
+   "title": "Whisper",
+   "artist": "Alarico",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-24",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#14)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100",
+   "note": "Hypnotischer Klockworks-Roller, der sich langsam festbeißt.",
+   "noteEn": "Hypnotic Klockworks roller that slowly locks you in.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#14, via BeatTracker 23.12.)",
+     "sourceUrl": "https://beattracker.com/categories/techno-raw-deep-hypnotic/92"
+    }
+   ]
+  },
+  {
+   "title": "Deep Suspicion",
+   "artist": "Axel Karakasis",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-24",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#21)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100",
+   "note": "Trockener, tiefer Groove vom Remain-Chef, pure Tool-Energie.",
+   "noteEn": "Dry, deep groove from the Remain boss, pure tool energy.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#21, via BeatTracker 23.12.)",
+     "sourceUrl": "https://beattracker.com/categories/techno-raw-deep-hypnotic/92"
+    }
+   ]
+  },
+  {
+   "title": "Elvis",
+   "artist": "iLee",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-24",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#18)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Treibender Peak-Time-Stampfer mit verspieltem Hook.",
+   "noteEn": "Driving peak-time stomper with a cheeky hook.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#18, via BeatTracker 23.12.)",
+     "sourceUrl": "https://beattracker.com/categories/techno-peak-time-driving/6"
+    }
+   ]
+  },
+  {
+   "title": "Intrusion",
+   "artist": "Akari System",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-24",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#20)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Dunkler, druckvoller Driver für die Hauptzeit.",
+   "noteEn": "Dark, punchy driver built for prime time.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#20, via BeatTracker 23.12.)",
+     "sourceUrl": "https://beattracker.com/categories/techno-peak-time-driving/6"
+    }
+   ]
+  },
+  {
+   "title": "Chasing The Dragon (Club Mix)",
+   "artist": "In Verruf",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-24",
+   "source": "Beatport Hard Techno Top 100 (#19)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Harter KRACH-Ballermann mit Rave-Euphorie.",
+   "noteEn": "Relentless KRACH banger with full-on rave euphoria.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#19, via BeatTracker 23.12.)",
+     "sourceUrl": "https://beattracker.com/categories/hard-techno/2"
+    }
+   ]
+  },
   {
    "title": "Ignition",
    "artist": "Eddy D'Amato",
