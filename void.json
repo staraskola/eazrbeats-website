@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-24",
+ "exported": "2026-12-25",
  "tracks": [
+  {
+   "title": "Source Code",
+   "artist": "Michael Banel, Rodri XXX, Innervoix",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-25",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#22)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Treibender Iboga-Techno mit psychedelischem Unterton.",
+   "noteEn": "Driving Iboga techno with a psychedelic edge.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#22)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Breakdown",
+   "artist": "Uncertain",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-25",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#24)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100",
+   "note": "Roher, rollender Warehouse-Groove von KD RAW.",
+   "noteEn": "Raw, rolling warehouse groove off KD RAW.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#24)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100"
+    }
+   ]
+  },
+  {
+   "title": "In Full Control",
+   "artist": "Tham",
+   "genre": "hard-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-25",
+   "source": "Beatport Hard Techno Top 100 (#29)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Harter, kompromissloser Kick für die späten Stunden.",
+   "noteEn": "Hard, no-nonsense kick for the late hours.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#29)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    }
+   ]
+  },
   {
    "title": "Whisper",
    "artist": "Alarico",
