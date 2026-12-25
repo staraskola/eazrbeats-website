@@ -1,6 +1,40 @@
 {
- "exported": "2026-12-24",
+ "exported": "2026-12-25",
  "tracks": [
+  {
+   "title": "To-K",
+   "artist": "Dj Babatr",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-25",
+   "source": "Beatport Latin Electronic Top 100 (#15, via BeatTracker, 24.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Perkussiver Latin-Groove, frisch in den Top 15.",
+   "noteEn": "Percussive Latin groove, fresh in the top fifteen.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#15, via BeatTracker, 24.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "grateful",
+   "artist": "Peter Guzman, AUGUXT",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-25",
+   "source": "Beatport Afro House Top 100 (#20, via BeatTracker, 24.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Warmer Afro-Groove, frisch in den Top 20.",
+   "noteEn": "Warm afro groove, fresh in the top twenty.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#20, via BeatTracker, 24.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
   {
    "title": "Badman Sound",
    "artist": "Akami, CAMPANINI, AL-GARB",
