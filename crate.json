@@ -1,6 +1,91 @@
 {
- "exported": "2026-12-25",
+ "exported": "2026-12-26",
  "tracks": [
+  {
+   "title": "Oh Ah",
+   "artist": "Avensis, Florent Feltz",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-26",
+   "source": "Beatport Afro House Top 100 (#19, via BeatTracker, 25.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Treibender Afro-Groove, frisch in den Top 20.",
+   "noteEn": "Driving afro groove, fresh in the top twenty.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#19, via BeatTracker, 25.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "The Future",
+   "artist": "Berin, Jerome Sydor, AVISHEK",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-26",
+   "source": "Beatport Melodic House & Techno Top 100 (#13)",
+   "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90",
+   "note": "Warme Melodien über rollendem Groove.",
+   "noteEn": "Warm melodies riding a rolling groove.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#13)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    }
+   ]
+  },
+  {
+   "title": "Back to Black",
+   "artist": "Ertan Koculu, DJ DIANELLA, TOLGA YAKALI",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-26",
+   "source": "Beatport Melodic House & Techno Top 100 (#17)",
+   "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90",
+   "note": "Sinnlicher Late-Night-Groove mit Vocal.",
+   "noteEn": "Sultry late-night groove with a vocal touch.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#17)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    }
+   ]
+  },
+  {
+   "title": "Like This",
+   "artist": "Filipe Guerra",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-26",
+   "source": "Beatport Latin Electronic Top 100 (#13, via BeatTracker, 25.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Perkussiver Latin-Groove von Filipe Guerra, schon in den Top 15.",
+   "noteEn": "Percussive Latin groove from Filipe Guerra, already in the top fifteen.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#13, via BeatTracker, 25.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Work",
+   "artist": "MAXI MERAKI, Greggio",
+   "genre": "melodic-house-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-26",
+   "source": "Beatport Melodic House & Techno Top 100 (#27, via BeatTracker, 25.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Groovy Melodic-House-Roller von MAXI MERAKI, frisch im Chart.",
+   "noteEn": "Groovy melodic house roller from MAXI MERAKI, fresh in the chart.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#27, via BeatTracker, 25.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
   {
    "title": "To-K",
    "artist": "Dj Babatr",
@@ -3656,7 +3741,7 @@
    "source": "Beatport Melodic House & Techno Top 100",
    "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
    "note": "Brunellos zweiter Chart-Track, mit Celia Babini.",
-   "noteEn": "Brunello's second chart track, with Celia Babini."
+   "noteEn": "Brunello's second chart track, featuring Celia Babini."
   },
   {
    "title": "Shinjuku (Extended Mix)",
@@ -3737,7 +3822,7 @@
    "source": "Beatport House Top 100",
    "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
    "note": "Defected-Remix mit viel Liebe in den Sets.",
-   "noteEn": "A Defected remix getting plenty of love in sets."
+   "noteEn": "A Defected remix getting plenty of love in the sets."
   },
   {
    "title": "Funky Feeling (Extended Mix)",
