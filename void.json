@@ -36,6 +36,77 @@
    ]
   },
   {
+   "title": "Chasing The Dragon (Club Mix)",
+   "artist": "In Verruf",
+   "genre": "hard-techno",
+   "tier": "weekly",
+   "dateAdded": "2026-12-26",
+   "source": "Beatport Hard Techno Top 100 (#19)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Harter KRACH-Ballermann mit Rave-Euphorie.",
+   "noteEn": "Relentless KRACH banger with full-on rave euphoria.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#19, via BeatTracker 23.12.)",
+     "sourceUrl": "https://beattracker.com/categories/hard-techno/2"
+    },
+    {
+     "source": "Beatport Hard Techno Top 100 (#12, via BeatTracker 26.12.)",
+     "sourceUrl": "https://beattracker.com/categories/hard-techno/2"
+    },
+    {
+     "source": "Techno Airlines Top 5 Techno Tracks of the Week (14.–20.12.) #5",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    }
+   ]
+  },
+  {
+   "title": "TIKA",
+   "artist": "Argy, Omiki",
+   "genre": "melodic-techno",
+   "tier": "weekly",
+   "dateAdded": "2026-12-26",
+   "source": "Beatport Melodic House & Techno Top 100 (#14, +41, via BeatTracker, 20.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
+   "note": "Dunkle Melodien, harter Kick: Argy trifft Omikis Psy-Energie.",
+   "noteEn": "Dark melodies, heavy kick: Argy meets Omiki's psy energy.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#14, +41, via BeatTracker, 20.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    },
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#4, via BeatTracker 26.12.)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    },
+    {
+     "source": "Techno Airlines Top 5 Techno Tracks of the Week (14.–20.12.) #1",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    }
+   ]
+  },
+  {
+   "title": "ARIA MATH",
+   "artist": "USH",
+   "genre": "hard-techno",
+   "tier": "weekly",
+   "dateAdded": "2026-12-26",
+   "source": "Beatport Hard Techno Top 100 (#8, Neueinstieg, via BeatTracker, 19.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
+   "note": "Frischer Neueinstieg: kalt, schnell und kompromisslos.",
+   "noteEn": "Fresh chart entry: cold, fast and zero compromise.",
+   "confirmations": [
+    {
+     "source": "Beatport Hard Techno Top 100 (#8, Neueinstieg, via BeatTracker, 19.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
+    },
+    {
+     "source": "Techno Airlines Top 5 Techno Tracks of the Week (14.–20.12.) #2",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
+    }
+   ]
+  },
+  {
    "title": "Source Code",
    "artist": "Michael Banel, Rodri XXX, Innervoix",
    "genre": "peak-time-driving",
@@ -151,23 +222,6 @@
     {
      "source": "Beatport Techno (Peak Time / Driving) Top 100 (#20, via BeatTracker 23.12.)",
      "sourceUrl": "https://beattracker.com/categories/techno-peak-time-driving/6"
-    }
-   ]
-  },
-  {
-   "title": "Chasing The Dragon (Club Mix)",
-   "artist": "In Verruf",
-   "genre": "hard-techno",
-   "tier": "daily",
-   "dateAdded": "2026-12-24",
-   "source": "Beatport Hard Techno Top 100 (#19)",
-   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
-   "note": "Harter KRACH-Ballermann mit Rave-Euphorie.",
-   "noteEn": "Relentless KRACH banger with full-on rave euphoria.",
-   "confirmations": [
-    {
-     "source": "Beatport Hard Techno Top 100 (#19, via BeatTracker 23.12.)",
-     "sourceUrl": "https://beattracker.com/categories/hard-techno/2"
     }
    ]
   },
@@ -342,23 +396,6 @@
    ]
   },
   {
-   "title": "TIKA",
-   "artist": "Argy, Omiki",
-   "genre": "melodic-techno",
-   "tier": "daily",
-   "dateAdded": "2026-12-21",
-   "source": "Beatport Melodic House & Techno Top 100 (#14, +41, via BeatTracker, 20.12.)",
-   "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
-   "note": "Dunkle Melodien, harter Kick: Argy trifft Omikis Psy-Energie.",
-   "noteEn": "Dark melodies, heavy kick: Argy meets Omiki's psy energy.",
-   "confirmations": [
-    {
-     "source": "Beatport Melodic House & Techno Top 100 (#14, +41, via BeatTracker, 20.12.)",
-     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
-    }
-   ]
-  },
-  {
    "title": "Anywhere",
    "artist": "SOLYD",
    "genre": "hard-techno",
@@ -371,23 +408,6 @@
    "confirmations": [
     {
      "source": "Beatport Hard Techno Top 100 (#16, +25, via BeatTracker, 20.12.)",
-     "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
-    }
-   ]
-  },
-  {
-   "title": "ARIA MATH",
-   "artist": "USH",
-   "genre": "hard-techno",
-   "tier": "daily",
-   "dateAdded": "2026-12-20",
-   "source": "Beatport Hard Techno Top 100 (#8, Neueinstieg, via BeatTracker, 19.12.)",
-   "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100",
-   "note": "Frischer Neueinstieg: kalt, schnell und kompromisslos.",
-   "noteEn": "Fresh chart entry: cold, fast and zero compromise.",
-   "confirmations": [
-    {
-     "source": "Beatport Hard Techno Top 100 (#8, Neueinstieg, via BeatTracker, 19.12.)",
      "sourceUrl": "https://www.beatport.com/genre/hard-techno/2/top-100"
     }
    ]
