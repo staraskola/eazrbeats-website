@@ -1,6 +1,74 @@
 {
- "exported": "2026-12-26",
+ "exported": "2026-12-27",
  "tracks": [
+  {
+   "title": "E.motion (Extended Mix)",
+   "artist": "Redhead Queen",
+   "genre": "melodic-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-27",
+   "source": "Beatport Melodic House & Techno Top 100 (#17)",
+   "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90",
+   "note": "Dunkler Melodic-Techno-Bogen mit schwebenden Synths.",
+   "noteEn": "Dark melodic techno journey with soaring synth lines.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#17)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    }
+   ]
+  },
+  {
+   "title": "Turned to Dust (Extended Mix)",
+   "artist": "ANSIDEE",
+   "genre": "melodic-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-27",
+   "source": "Beatport Melodic House & Techno Top 100 (#24)",
+   "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90",
+   "note": "Düsterer, treibender Melodic Techno mit viel Weite.",
+   "noteEn": "Brooding, driving melodic techno with a huge sense of space.",
+   "confirmations": [
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#24)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    }
+   ]
+  },
+  {
+   "title": "Sound of Desire",
+   "artist": "ANNĒ",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-27",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#25)",
+   "sourceUrl": "https://beattracker.com/categories/techno-raw-deep-hypnotic/92",
+   "note": "Hypnotischer, rollender Groove für die tiefen Stunden.",
+   "noteEn": "Hypnotic rolling groove built for the deep hours.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#25)",
+     "sourceUrl": "https://beattracker.com/categories/techno-raw-deep-hypnotic/92"
+    }
+   ]
+  },
+  {
+   "title": "Nauasi",
+   "artist": "Amotik",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2026-12-27",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#28)",
+   "sourceUrl": "https://beattracker.com/categories/techno-raw-deep-hypnotic/92",
+   "note": "Trockener, tranceartiger Loop mit dunklem Sog.",
+   "noteEn": "Dry, trance-inducing loop with a dark undertow.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#28)",
+     "sourceUrl": "https://beattracker.com/categories/techno-raw-deep-hypnotic/92"
+    }
+   ]
+  },
   {
    "title": "Connection",
    "artist": "Demon Noise, Shadowmaw",
