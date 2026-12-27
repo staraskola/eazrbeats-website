@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-26",
+ "exported": "2026-12-27",
  "tracks": [
+  {
+   "title": "La Luna (Ramon Bedoya, Vanjee Remix)",
+   "artist": "Esguerra, David Santhos",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-27",
+   "source": "Beatport Latin Electronic Top 100 (#18, via BeatTracker, 25.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Perkussiver Latin-Groove, frisch im Remix-Gewand.",
+   "noteEn": "Percussive Latin groove, freshly remixed.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#18, via BeatTracker, 25.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Yamore",
+   "artist": "Salif Keita, Cesária Evora, MoBlack",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-27",
+   "source": "Beatport Afro House Top 100 (#29, via BeatTracker, 26.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Zwei Afro-Legenden, jetzt im warmen House-Remix vereint.",
+   "noteEn": "Two African legends reunited in a warm house remix.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#29, via BeatTracker, 26.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Groovejet (If This Ain't Love) (not without friends Extended Remix)",
+   "artist": "Spiller, Sophie Ellis-Bextor, William Kiss, Jordan Brando, Luke Alessi",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-27",
+   "source": "Beatport House Top 100 (#28, via BeatTracker, 26.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "Disco-Klassiker frisch neu gemixt, zeitlos tanzbar.",
+   "noteEn": "A disco classic freshly remixed, timeless on the floor.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#28, via BeatTracker, 26.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    }
+   ]
+  },
   {
    "title": "Oh Ah",
    "artist": "Avensis, Florent Feltz",
@@ -226,7 +277,7 @@
    "title": "Side Effect (Extended Mix)",
    "artist": "Andrea Oliva, SiiNA",
    "genre": "melodic-house-techno",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-12-22",
    "source": "Beatport Melodic House & Techno Top 100 (#30, 21.12.)",
    "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
@@ -236,6 +287,14 @@
     {
      "source": "Beatport Melodic House & Techno Top 100 (#30, 21.12.)",
      "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    },
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#18, via BeatTracker 26.12.)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    },
+    {
+     "source": "Techno Airlines Top 5 Techno Tracks of the Week (14.–20.12.) #4",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
     }
    ]
   },
@@ -260,7 +319,7 @@
    "title": "The Unknown (Extended Mix)",
    "artist": "Miss Monique",
    "genre": "melodic-house-techno",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-12-22",
    "source": "Beatport Melodic House & Techno Top 100 (#24, 21.12.)",
    "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
@@ -270,6 +329,14 @@
     {
      "source": "Beatport Melodic House & Techno Top 100 (#24, 21.12.)",
      "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    },
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#10, via BeatTracker 26.12.)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    },
+    {
+     "source": "Techno Airlines Top 5 Techno Tracks of the Week (14.–20.12.) #3",
+     "sourceUrl": "https://www.technoairlines.com/blog/top-5-techno-tracks-of-the-week"
     }
    ]
   },
