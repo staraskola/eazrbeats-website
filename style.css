@@ -570,7 +570,13 @@ body:not([data-page="embers"]) .s-locked.denied { border-color: rgba(255,79,216,
 @keyframes hack-logo { 0% { transform: translate(-51%, -50%); clip-path: inset(0 0 55% 0); } 50% { transform: translate(-49%, -50%); clip-path: inset(30% 0 0 0); } 100% { transform: translate(-50%, -50%); clip-path: inset(0); } }
 @keyframes hack-shift { 0% { transform: translateX(-3%); } 50% { transform: translateX(4%); } 100% { transform: translateX(-1%); } }
 body[data-page="start"]:has(.hack-glitch.big) .bg-video { transform: translateX(-5px) skewX(-1deg); filter: hue-rotate(40deg) saturate(1.4); }
-@media (prefers-reduced-motion: reduce) { .hack-glitch .grain { animation: none; } .hack-glitch .ember, .hack-glitch .elogo { display: none; } }
+/* the ember eye: a few times per visit the page goes dark and a glowing dragon eye opens (drawn by glitch.js) */
+.hack-glitch .dim { position: absolute; inset: 0; background: #050000; opacity: 0; transition: opacity .12s; }
+.hack-glitch canvas.eye { position: absolute; inset: auto; left: 50%; top: 50%; height: auto; max-width: none; transform: translate(-50%, -50%); opacity: 0; image-rendering: auto; }
+.hack-glitch.eyes .dim { opacity: 0.9; }
+.hack-glitch.eyes canvas.eye { opacity: 1; }
+.hack-glitch.eyes canvas:not(.eye) { opacity: 0.85; }
+@media (prefers-reduced-motion: reduce) { .hack-glitch .grain { animation: none; } .hack-glitch .ember, .hack-glitch .elogo, .hack-glitch .eye, .hack-glitch .dim { display: none; } }
 
 /* ---- /live: countdown + (optional) embedded Twitch player ---- */
 .countdown { margin: 2px 0 4px; font-size: clamp(18px, 3vw, 24px); letter-spacing: 0.12em; color: #FFE7D2; }

@@ -178,7 +178,7 @@ def page(name, title, desc, canon, body, scripts=(), og='og-image.jpg', css=(), 
 <link rel="stylesheet" href="{v('style.css')}">
 {''.join(f'<link rel="stylesheet" href="{v(c)}">' + chr(10) for c in css)}{SCHEMA if name == 'start' else EVENT_SCHEMA if name == 'embers' else ''}</head>
 <body data-page="{name}">
-{'' if immersive else BG_LAYERS}{'<div class="hack-glitch" aria-hidden="true"><div class="grain"></div><canvas></canvas><div class="ember"></div><img class="elogo" src="embers-logo.png" alt=""></div>' if name == 'start' else ''}
+{'' if immersive else BG_LAYERS}{'<div class="hack-glitch" aria-hidden="true"><div class="grain"></div><div class="dim"></div><canvas class="eye"></canvas><canvas></canvas><div class="ember"></div><img class="elogo" src="embers-logo.png" alt=""></div>' if name == 'start' else ''}
 
 <div class="topbar">
   <div class="chrome">
