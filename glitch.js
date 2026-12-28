@@ -95,12 +95,23 @@
       while (d < R * 1.05) { d += R * (0.04 + r() * 0.08); t += (r() - 0.5) * 0.22; ic.lineTo(cx + Math.cos(t) * d, cy + Math.sin(t) * d); }
       ic.stroke();
     }
+    // fine grain: tiny hot and dark specks, brighter near the pupil
+    for (let i = 0; i < 4200; i++) {
+      const t = r() * Math.PI * 2, d = R * Math.sqrt(r()), sz = EW * (0.0008 + r() * 0.0022);
+      const hot = r() < 0.5 + 0.3 * (1 - d / R);
+      ic.fillStyle = hot ? 'rgba(255,' + (150 + r() * 90 | 0) + ',60,' + (0.12 + r() * 0.25) * (1 - d / R * 0.6) + ')' : 'rgba(50,0,0,' + (0.1 + r() * 0.25) + ')';
+      ic.fillRect(cx + Math.cos(t) * d, cy + Math.sin(t) * d, sz, sz);
+    }
+    // hot core glow behind the pupil
+    const core = ic.createRadialGradient(cx, cy, 0, cx, cy, R * 0.35);
+    core.addColorStop(0, 'rgba(255,220,120,0.55)'); core.addColorStop(1, 'rgba(255,140,30,0)');
+    ic.globalCompositeOperation = 'lighter'; ic.fillStyle = core; ic.fillRect(0, 0, EW, EH); ic.globalCompositeOperation = 'source-over';
     // limbal ring
     ic.strokeStyle = 'rgba(20,0,0,0.75)'; ic.lineWidth = R * 0.08;
     ic.beginPath(); ic.arc(cx, cy, R * 0.98, 0, 7); ic.stroke();
   }
-  // open: 0..1 lid opening, pupil: slit half-width as share of the iris radius
-  function drawEye(open, pupil) {
+  // open: 0..1 lid opening, pupil: slit half-width as share of the iris radius, gx/gy: gaze as share of the iris radius
+  function drawEye(open, pupil, gx, gy) {
     const cx = EW / 2, cy = EH / 2, a = EW * 0.42, b = EW * 0.2 * Math.max(0.02, open), R = EW * 0.43;
     ec.clearRect(0, 0, EW, EH);
     // outer heat glow around the lids
@@ -112,15 +123,26 @@
     ec.restore();
     ec.save();
     lid(ec, cx, cy, a, b); ec.clip();
-    ec.drawImage(iris, 0, 0);
-    // slit pupil (pointed, taller than the opening) with a red-hot rim
-    const pw = R * pupil * 0.7, ph = EW * 0.27;
+    ec.fillStyle = '#1c0200'; ec.fillRect(0, 0, EW, EH);
+    const ox = gx * R, oy = gy * R;
+    ec.drawImage(iris, ox, oy);
+    // slit pupil like a dragon's: tilted, pointed ends, a diamond bulge in the middle, ragged edges
+    const ph = EW * 0.26, tilt = 0.22, pr = pupilRag;
+    ec.save(); ec.translate(cx + ox, cy + oy); ec.rotate(tilt);
     ec.beginPath();
-    ec.moveTo(cx, cy - ph);
-    ec.bezierCurveTo(cx + pw * 1.25, cy - ph * 0.45, cx + pw * 1.25, cy + ph * 0.45, cx, cy + ph);
-    ec.bezierCurveTo(cx - pw * 1.25, cy + ph * 0.45, cx - pw * 1.25, cy - ph * 0.45, cx, cy - ph);
-    ec.shadowColor = 'rgba(255,40,0,0.95)'; ec.shadowBlur = EW * 0.025;
-    ec.fillStyle = '#050000'; ec.fill(); ec.shadowBlur = 0; ec.fill();
+    for (let side = 1; side >= -1; side -= 2) {
+      for (let i = 0; i <= 40; i++) {
+        const k = side > 0 ? i : 40 - i, v = k / 20 - 1, av = Math.abs(v);
+        const prof = Math.pow(1 - av, 0.8) * (0.32 + 0.68 * Math.max(0, 1 - av / 0.32));
+        const x = side * (R * pupil * prof * (1 + pr[k + (side > 0 ? 0 : 41)]));
+        const y = v * ph;
+        if (side > 0 && i === 0) ec.moveTo(x, y); else ec.lineTo(x, y);
+      }
+    }
+    ec.closePath();
+    ec.shadowColor = 'rgba(255,60,0,0.9)'; ec.shadowBlur = EW * 0.02;
+    ec.fillStyle = '#060000'; ec.fill(); ec.shadowBlur = 0; ec.fill();
+    ec.restore();
     // inner lid shadow, so it reads as a lidded eye and not a flat disc
     lid(ec, cx, cy, a, b);
     ec.strokeStyle = 'rgba(10,0,0,0.85)'; ec.lineWidth = b * 0.3; ec.shadowColor = '#000'; ec.shadowBlur = b * 0.35; ec.stroke();
@@ -134,6 +156,7 @@
     lid(ec, cx, cy, a, b);
     ec.strokeStyle = 'rgba(255,150,60,0.55)'; ec.lineWidth = EW * 0.0025; ec.stroke();
   }
+  const pupilRag = (function () { const r = rnd(99); const a = []; for (let i = 0; i < 82; i++) a.push((r() - 0.5) * 0.16); return a.map((v, i) => (v + (a[i - 1] || v) + (a[i + 1] || v)) / 3); })();
   buildIris();
 
   function source() {
@@ -185,10 +208,19 @@
 
   let timer = 0, running = true, count = 0;
   const ease = x => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
+  // gaze keyframes [ms, x, y]; moves are fast (saccades), holds are still
+  const GAZE = [[0, 0, 0], [520, 0, 0], [600, -0.24, 0.04], [950, -0.24, 0.04], [1030, 0.22, -0.03], [1400, 0.22, -0.03], [1480, 0.02, 0.05], [9999, 0.02, 0.05]];
+  function gazeAt(t) {
+    for (let i = 1; i < GAZE.length; i++) if (t < GAZE[i][0]) {
+      const a = GAZE[i - 1], b = GAZE[i], u = (t - a[0]) / (b[0] - a[0]), e = u * u * (3 - 2 * u);
+      return [a[1] + (b[1] - a[1]) * e, a[2] + (b[2] - a[2]) * e];
+    }
+    return [0, 0];
+  }
   // the eye: screen goes dark, the lid snaps open, pupil narrows to a slit, glitch tears it, lid shuts
   function eyeBurst(done) {
     if (!eye) return done();
-    const t0 = performance.now(), T = 1900;
+    const t0 = performance.now(), T = 2400;
     eyeOn = true; wrap.classList.add('eyes');
     let last = 0;
     (function step(now) {
@@ -198,10 +230,14 @@
         return done();
       }
       const open = t < 260 ? ease(t / 260) : t > T - 220 ? 1 - ease((t - (T - 220)) / 220) : 1;
-      const pupil = 0.36 - 0.24 * ease((t - 260) / 650);
-      drawEye(open, pupil);
+      const snap = t < 200 ? 0 : Math.min(1, (t - 200) / 280), back = 1 + 2.2 * Math.pow(snap - 1, 3) + 1.2 * Math.pow(snap - 1, 2); // ease-out with a little overshoot
+      const twitch = t > 1250 && t < 1450 ? Math.sin((t - 1250) / 200 * Math.PI) * 0.18 : 0;
+      const pupil = 0.2 - 0.075 * back - 0.025 * twitch;
+      // the gaze wanders: quick saccades left, right, then back to the viewer
+      const g = gazeAt(t);
+      drawEye(open, pupil, g[0], g[1]);
       // torn bands over the eye at the start and the end
-      const tearing = t < 380 || (t > 1150 && t < T - 120);
+      const tearing = t < 380 || (t > T - 560 && t < T - 120);
       if (tearing && now - last > 55) { last = now; wrap.classList.add('on'); frame(1.6); }
       if (!tearing) { wrap.classList.remove('on'); ctx.clearRect(0, 0, fx.width, fx.height); }
       eye.style.transform = 'translate(-50%,-50%)' + (tearing ? ' translateX(' + ((Math.random() - 0.5) * 14).toFixed(1) + 'px)' : '');
@@ -234,6 +270,7 @@
   window.eazrGlitch = {
     burst() { clearTimeout(timer); burst(); },
     eye() { clearTimeout(timer); count = 3; burst(); },
+    still(open, pupil, gx, gy) { running = false; clearTimeout(timer); eyeOn = true; wrap.classList.add('eyes'); drawEye(open, pupil, gx || 0, gy || 0); }, // preview: frozen eye
     stop() { running = false; clearTimeout(timer); },
   };
 })();
