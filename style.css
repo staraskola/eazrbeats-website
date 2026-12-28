@@ -575,8 +575,10 @@ body[data-page="start"]:has(.hack-glitch.big) .bg-video { transform: translateX(
 .hack-glitch canvas.eye { position: absolute; inset: auto; left: 50%; top: 50%; height: auto; max-width: none; transform: translate(-50%, -50%); opacity: 0; image-rendering: auto; }
 .hack-glitch.eyes .dim { opacity: 0.9; }
 .hack-glitch.eyes canvas.eye { opacity: 1; }
-.hack-glitch.eyes canvas:not(.eye) { opacity: 0.85; }
-@media (prefers-reduced-motion: reduce) { .hack-glitch .grain { animation: none; } .hack-glitch .ember, .hack-glitch .elogo, .hack-glitch .eye, .hack-glitch .dim { display: none; } }
+.hack-glitch.eyes canvas:not(.eye):not(.fire) { opacity: 0.85; }
+.hack-glitch canvas.fire { opacity: 0; image-rendering: auto; }
+.hack-glitch.eyes canvas.fire { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .hack-glitch .grain { animation: none; } .hack-glitch .ember, .hack-glitch .elogo, .hack-glitch .eye, .hack-glitch .fire, .hack-glitch .dim { display: none; } }
 
 /* ---- /live: countdown + (optional) embedded Twitch player ---- */
 .countdown { margin: 2px 0 4px; font-size: clamp(18px, 3vw, 24px); letter-spacing: 0.12em; color: #FFE7D2; }
