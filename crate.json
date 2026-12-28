@@ -1,6 +1,74 @@
 {
- "exported": "2026-12-27",
+ "exported": "2026-12-28",
  "tracks": [
+  {
+   "title": "Estarabim",
+   "artist": "Erkin Koray, Burak Cilt, HVMZA",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-28",
+   "source": "Beatport Latin Electronic Top 100 (#20, via BeatTracker, 27.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Psychedelischer Sample-Flip, treibt den Floor nach vorn.",
+   "noteEn": "A psych-rock sample flip that drives the dancefloor.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#20, via BeatTracker, 27.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Sauti",
+   "artist": "Francis Mercier, Faul & Wad, African Childrens Choir",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-28",
+   "source": "Beatport Afro House Top 100 (#25, via BeatTracker, 27.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Chorgesang trifft treibenden Afro-Groove, pure Energie.",
+   "noteEn": "Choir vocals meet a driving afro groove, pure energy.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#25, via BeatTracker, 27.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Celebration (Antdot, Maz (BR) Edit)",
+   "artist": "Frankie Romano, Supermini",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-28",
+   "source": "Beatport Afro House Top 100 (#21, via BeatTracker, 27.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Fröhlicher Afro-Edit, der sofort gute Laune bringt.",
+   "noteEn": "A cheerful afro edit that lifts the mood instantly.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#21, via BeatTracker, 27.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Ansiedad",
+   "artist": "Julian Solorzano",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-28",
+   "source": "Beatport Latin Electronic Top 100 (#13, via BeatTracker, 27.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Spanischer Latin-Groove mit nervösem, treibendem Flow.",
+   "noteEn": "Spanish-flavored Latin groove with a nervy, driving flow.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#13, via BeatTracker, 27.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
   {
    "title": "La Luna (Ramon Bedoya, Vanjee Remix)",
    "artist": "Esguerra, David Santhos",
@@ -993,15 +1061,19 @@
    "title": "Panorama",
    "artist": "Mosoo, Sentin",
    "genre": "melodic-house-techno",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-12-13",
    "source": "Beatport Melodic House & Techno Top 100 (#22, Neueinstieg, via BeatTracker, 12.12.)",
    "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90",
-   "note": "Warmer Melodic House auf Magnifik, frisch eingestiegen.",
-   "noteEn": "Warm melodic house on Magnifik, a fresh chart entry.",
+   "note": "Warmer Melodic House auf Magnifik, zwei Wochen später schon in den Top 15.",
+   "noteEn": "Warm melodic house on Magnifik, now in the top 15 two weeks on.",
    "confirmations": [
     {
      "source": "Beatport Melodic House & Techno Top 100 (#22, via BeatTracker, 12.12.)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
+    },
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#13, via BeatTracker, 26.12.)",
      "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
     }
    ]
@@ -1299,16 +1371,20 @@
    "title": "La Pata",
    "artist": "Jesus Fernandez, PVTV",
    "genre": "latin-house",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-12-08",
    "source": "Beatport Latin Electronic Top 100 (#19, via BeatTracker, 06.12.)",
    "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
-   "note": "Perkussiver Latin-Banger, taufrisch in den Top 20.",
-   "noteEn": "Percussive Latin banger, fresh in the top twenty.",
+   "note": "Perkussiver Latin-Banger, jetzt schon in den Top 5.",
+   "noteEn": "Percussive Latin banger, now climbed into the top five.",
    "confirmations": [
     {
      "source": "Beatport Latin Electronic Top 100 (#19, via BeatTracker, 06.12.)",
      "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    },
+    {
+     "source": "Beatport Latin Electronic Top 100 (#5, via BeatTracker, 26.12.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
     }
    ]
   },
@@ -1316,15 +1392,19 @@
    "title": "Domino (AMÉMÉ's Touch)",
    "artist": "Oxia",
    "genre": "afro-house",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-12-08",
    "source": "Beatport Afro House Top 100 (#13, via BeatTracker, 07.12.)",
    "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
-   "note": "Oxia mit AMÉMÉs Touch: warmer Afro-Groove, ganz frisch.",
-   "noteEn": "Oxia gets the AMÉMÉ touch: warm afro groove, brand new.",
+   "note": "Oxia mit AMÉMÉs Touch: warmer Afro-Groove, jetzt in den Top 5.",
+   "noteEn": "Oxia gets the AMÉMÉ touch: warm afro groove, now in the top five.",
    "confirmations": [
     {
      "source": "Beatport Afro House Top 100 (#13, via BeatTracker, 07.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    },
+    {
+     "source": "Beatport Afro House Top 100 (#5, via BeatTracker, 26.12.)",
      "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
     }
    ]
@@ -1384,15 +1464,19 @@
    "title": "Aguila (Original Mix)",
    "artist": "Quinema",
    "genre": "latin-house",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-12-07",
    "source": "Beatport Latin Electronic Top 100 (#11, via BeatTracker, 07.12.)",
    "sourceUrl": "https://beattracker.com/categories/latin-electronic/111",
-   "note": "Treibender Latin-House-Groove, neu in den Top 15.",
-   "noteEn": "Driving Latin house groove, new in the top fifteen.",
+   "note": "Treibender Latin-House-Groove, weiter stabil in den Top 10.",
+   "noteEn": "Driving Latin house groove, holding steady in the top ten.",
    "confirmations": [
     {
      "source": "Beatport Latin Electronic Top 100 (#11, via BeatTracker, 07.12.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
+    },
+    {
+     "source": "Beatport Latin Electronic Top 100 (#8, via BeatTracker, 26.12.)",
      "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
     }
    ]
@@ -1655,7 +1739,7 @@
    "title": "What's That Sound",
    "artist": "Ajna (BE), abrahamblue",
    "genre": "melodic-house-techno",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-12-02",
    "source": "Beatport Melodic House & Techno Top 100 (#4, via BeatTracker, 01.12.)",
    "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100",
@@ -1665,6 +1749,10 @@
     {
      "source": "Beatport Melodic House & Techno Top 100 (#4, via BeatTracker, 01.12.)",
      "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    },
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#8, via BeatTracker, 26.12.)",
+     "sourceUrl": "https://beattracker.com/categories/melodic-house-techno/90"
     }
    ]
   },
@@ -2180,7 +2268,7 @@
    "title": "El Trompetista (Radio Edit)",
    "artist": "Toni Gómez, dddancos",
    "genre": "latin-house",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-11-24",
    "source": "Beatport Latin Electronic Top 100 (#3)",
    "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
@@ -2194,6 +2282,10 @@
     {
      "source": "Beatport Track Page (Nervous Records)",
      "sourceUrl": "https://www.beatport.com/track/el-trompetista/29740709"
+    },
+    {
+     "source": "Beatport Latin Electronic Top 100 (#3/#4, via BeatTracker, 26.12.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
     }
    ]
   },
@@ -2273,15 +2365,19 @@
    "title": "Feel The Power",
    "artist": "IDEMI",
    "genre": "house",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-11-22",
    "source": "Beatport House Top 100 (#3)",
    "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
-   "note": "Treibender House-Opener, aktuell Top 3 bei Beatport.",
-   "noteEn": "Driving house opener, currently top 3 on Beatport.",
+   "note": "Treibender House-Opener, jetzt ganz oben auf Platz 1 bei Beatport.",
+   "noteEn": "Driving house opener, now sitting at number one on Beatport.",
    "confirmations": [
     {
      "source": "Beatport House Top 100 (#3, via BeatTracker, 21.11.)",
+     "sourceUrl": "https://beattracker.com/categories/house/5"
+    },
+    {
+     "source": "Beatport House Top 100 (#1, via BeatTracker, 26.12.)",
      "sourceUrl": "https://beattracker.com/categories/house/5"
     }
    ]
@@ -2290,7 +2386,7 @@
    "title": "Jaleo",
    "artist": "Javi Torres, El Chuape, MichaelBM",
    "genre": "latin-house",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-11-22",
    "source": "Beatport Latin Electronic Top 100 (#1)",
    "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
@@ -2299,6 +2395,10 @@
    "confirmations": [
     {
      "source": "Beatport Latin Electronic Top 100 (#1, via BeatTracker, 21.11.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
+    },
+    {
+     "source": "Beatport Latin Electronic Top 100 (#2, via BeatTracker, 26.12.)",
      "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
     }
    ]
@@ -2585,7 +2685,7 @@
    "title": "So Fly",
    "artist": "Riton, Kid Enigma, RUZE",
    "genre": "house",
-   "tier": "daily",
+   "tier": "weekly",
    "dateAdded": "2026-11-11",
    "source": "Beatport House Top 100 (#1, 09.11.)",
    "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
@@ -2595,6 +2695,10 @@
     {
      "source": "Beatport House Top 100 (#1, 09.11.)",
      "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    },
+    {
+     "source": "Beatport House Top 100 (#5, via BeatTracker, 26.12.)",
+     "sourceUrl": "https://beattracker.com/categories/house/5"
     }
    ]
   },
