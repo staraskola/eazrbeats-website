@@ -1,6 +1,65 @@
 {
- "exported": "2026-12-28",
+ "exported": "2026-12-29",
  "tracks": [
+  {
+   "title": "Temporal Collapse (Peak Mode Mix)",
+   "artist": "YellowHeads, HOF(DE)",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-29",
+   "source": "Beatport Techno (Peak Time / Driving) Hype (#3, via BeatTracker, 28.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/hype-100",
+   "note": "Druckvoller Peak-Mode-Roller mit düsterem Sog.",
+   "noteEn": "Pressure-heavy peak-mode roller with a dark pull.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Hype (#3, via BeatTracker, 28.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/hype-100"
+    },
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#48, via BeatTracker, 28.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Hydrolyse",
+   "artist": "Parus Major",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-29",
+   "source": "Beatport Techno (Peak Time / Driving) Hype (#7, via BeatTracker, 28.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/hype-100",
+   "note": "Treibender Groove mit kaltem, rollendem Bass.",
+   "noteEn": "Driving groove riding a cold, rolling bassline.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Hype (#7, via BeatTracker, 28.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/hype-100"
+    },
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#49, via BeatTracker, 28.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Feel It",
+   "artist": "Basilone",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-29",
+   "source": "Beatport Techno (Peak Time / Driving) Hype (#1, via BeatTracker, 28.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/hype-100",
+   "note": "Frischer Hype-Spitzenreiter, straight nach vorn.",
+   "noteEn": "Fresh hype chart-topper, straight-ahead and relentless.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Hype (#1, via BeatTracker, 28.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/hype-100"
+    }
+   ]
+  },
   {
    "title": "Planet B (Extended Mix)",
    "artist": "Panteros666, The Rocketman",
