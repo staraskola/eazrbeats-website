@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-28",
+ "exported": "2026-12-29",
  "tracks": [
+  {
+   "title": "Beauty and The Bitch",
+   "artist": "Filipe Guerra",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-29",
+   "source": "Beatport Latin Electronic Top 100 (#11, via BeatTracker, 28.12.)",
+   "sourceUrl": "https://beattracker.com/categories/latin-electronic/111",
+   "note": "Dritter Filipe-Guerra-Treffer, frecher Titel, treibt den Latin-Floor.",
+   "noteEn": "Filipe Guerra's third entry, a cheeky title that drives the Latin floor.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#11, via BeatTracker, 28.12.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
+    }
+   ]
+  },
+  {
+   "title": "Cocota",
+   "artist": "Luca vd Hombergh",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-29",
+   "source": "Beatport Latin Electronic Top 100 (#21, via BeatTracker, 28.12.)",
+   "sourceUrl": "https://beattracker.com/categories/latin-electronic/111",
+   "note": "Treibender Latin-Groove, frisch in den Top 25.",
+   "noteEn": "Driving Latin groove, fresh in the top twenty-five.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#21, via BeatTracker, 28.12.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
+    }
+   ]
+  },
+  {
+   "title": "On The Block",
+   "artist": "Ned Bennett, 6 SENSE",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-29",
+   "source": "Beatport Latin Electronic Top 100 (#19, via BeatTracker, 28.12.)",
+   "sourceUrl": "https://beattracker.com/categories/latin-electronic/111",
+   "note": "Perkussiver Latin-Groove, frisch in den Top 20.",
+   "noteEn": "Percussive Latin groove, fresh in the top twenty.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#19, via BeatTracker, 28.12.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
+    }
+   ]
+  },
   {
    "title": "Estarabim",
    "artist": "Erkin Koray, Burak Cilt, HVMZA",
