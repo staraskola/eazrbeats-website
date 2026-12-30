@@ -1,6 +1,91 @@
 {
- "exported": "2026-12-29",
+ "exported": "2026-12-30",
  "tracks": [
+  {
+   "title": "World Hold On (feat. Steve Edwards) (Fisher Rework, Extended Mix)",
+   "artist": "Bob Sinclar, Steve Edwards",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2026-12-30",
+   "source": "Beatport House Top 100 (#28, via BeatTracker, 29.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/house/5/top-100",
+   "note": "FISHER-Rework des Bob-Sinclar-Klassikers für den Floor.",
+   "noteEn": "FISHER's rework of the Bob Sinclar classic for the floor.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#28, via BeatTracker, 29.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/house/5/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Metropolis (Yasmin Regisford Remix)",
+   "artist": "DJ Hyperdrive, BCCO, Yasmin Regisford",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-30",
+   "source": "Beatport Latin Electronic Top 100 (#30, via BeatTracker, 29.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Treibender Latin-Remix, frisch in den Top 30.",
+   "noteEn": "Driving Latin remix, fresh in the top thirty.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#30, via BeatTracker, 29.12.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
+    }
+   ]
+  },
+  {
+   "title": "Ramos (Verraco Reshape)",
+   "artist": "Ploy, Verraco",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-30",
+   "source": "Beatport Latin Electronic Top 100 (#16, via BeatTracker, 29.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Verracos Reshape: treibender Latin-Groove im Chart.",
+   "noteEn": "Verraco's reshape: a driving Latin groove in the chart.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#16, via BeatTracker, 29.12.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
+    }
+   ]
+  },
+  {
+   "title": "Shake It Out",
+   "artist": "QMore, eXotic",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-30",
+   "source": "Beatport Latin Electronic Top 100 (#23, via BeatTracker, 29.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Perkussiver Latin-Groove, frisch in den Top 25.",
+   "noteEn": "Percussive Latin groove, fresh in the top twenty-five.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#23, via BeatTracker, 29.12.)",
+     "sourceUrl": "https://beattracker.com/categories/latin-electronic/111"
+    }
+   ]
+  },
+  {
+   "title": "Do You Love Me",
+   "artist": "Sam Blacky, Ted Bear, NOAYDI",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-30",
+   "source": "Beatport Afro House Top 100 (#21, via BeatTracker, 30.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Treibender Afro-Groove, frisch in den Top 20.",
+   "noteEn": "Driving afro groove, fresh in the top twenty.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#21, via BeatTracker, 30.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
   {
    "title": "Beauty and The Bitch",
    "artist": "Filipe Guerra",
