@@ -1,6 +1,69 @@
 {
- "exported": "2026-12-30",
+ "exported": "2026-12-31",
  "tracks": [
+  {
+   "title": "The Portal (Techno Version)",
+   "artist": "Charlotte de Witte, Avalon, GMS",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-31",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#15)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Harte Stabs, schwere Breaks und ein Hauch Psy aus der KNTXT-Küche.",
+   "noteEn": "Heavy stabs, big breakdowns and a psy edge straight out of KNTXT.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#15, via BeatTracker, 30.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    },
+    {
+     "source": "We Rave You",
+     "sourceUrl": "https://weraveyou.com/2026/11/charlotte-de-witte-avalon-gms-the-portal-out-now/"
+    },
+    {
+     "source": "EDMTunes",
+     "sourceUrl": "https://www.edmtunes.com/2026/11/27/charlotte-de-witte-avalon-gms-the-portal/"
+    }
+   ]
+  },
+  {
+   "title": "Vorne Links",
+   "artist": "NÜS (DE)",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2026-12-31",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#29)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Frisch vom 25.12., treibt geradeaus nach vorne.",
+   "noteEn": "Fresh off Christmas Day, straight-ahead driving roller.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#29, via BeatTracker, 30.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Voices In My Head",
+   "artist": "Argy, Anyma (ofc), Son of Son",
+   "genre": "melodic-techno",
+   "tier": "daily",
+   "dateAdded": "2026-12-31",
+   "source": "EDM.com (Interview)",
+   "sourceUrl": "https://edm.com/interviews/son-of-son-interview-anyma-argy-voices-in-my-head/",
+   "note": "Anyma, Argy und Son of Son mit dunklem Melodic-Techno.",
+   "noteEn": "Anyma, Argy and Son of Son deliver dark melodic techno.",
+   "confirmations": [
+    {
+     "source": "EDM.com (Interview)",
+     "sourceUrl": "https://edm.com/interviews/son-of-son-interview-anyma-argy-voices-in-my-head/"
+    },
+    {
+     "source": "Beatport Melodic House & Techno Top 100 (#48, via BeatTracker, 30.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/melodic-house-techno/90/top-100"
+    }
+   ]
+  },
   {
    "title": "Rings Of Light (Knarz Mix)",
    "artist": "Sven Väth, Roman Flügel",
