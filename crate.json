@@ -1,6 +1,44 @@
 {
- "exported": "2026-12-30",
+ "exported": "2026-12-31",
  "tracks": [
+  {
+   "title": "Positions",
+   "artist": "Adam Port, Stryv, Malachiii",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-31",
+   "source": "Electronic Groove",
+   "sourceUrl": "https://electronicgroove.com/adam-port-stryv-and-malachiii-reunite-for-new-single-positions/",
+   "note": "Keinemusik-Trio wieder vereint, groovy wie gewohnt.",
+   "noteEn": "The Keinemusik trio reunites, groovy as ever.",
+   "confirmations": [
+    {
+     "source": "Electronic Groove",
+     "sourceUrl": "https://electronicgroove.com/adam-port-stryv-and-malachiii-reunite-for-new-single-positions/"
+    },
+    {
+     "source": "Beatport Afro House Top 100 (#48, via BeatTracker, 30.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Fake Love",
+   "artist": "Baréli",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2026-12-31",
+   "source": "Beatport Afro House Top 100 (#30, via BeatTracker, 30.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Treibender Afro-Groove, frisch in den Top 30.",
+   "noteEn": "Driving afro groove, fresh in the top thirty.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#30, via BeatTracker, 30.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
   {
    "title": "World Hold On (feat. Steve Edwards) (Fisher Rework, Extended Mix)",
    "artist": "Bob Sinclar, Steve Edwards",
