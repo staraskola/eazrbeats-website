@@ -1,6 +1,91 @@
 {
- "exported": "2026-12-31",
+ "exported": "2027-01-01",
  "tracks": [
+  {
+   "title": "Leila",
+   "artist": "Brenda",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2027-01-01",
+   "source": "Beatport Latin Electronic Top 100 (#21, via BeatTracker, 31.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Perkussiver Latin-Groove von Brenda, frisch in den Top 25.",
+   "noteEn": "Percussive Latin groove from Brenda, fresh in the top twenty-five.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#21, via BeatTracker, 31.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Fiesta",
+   "artist": "The Deepshakerz, Valle (CR)",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2027-01-01",
+   "source": "Beatport Afro House Top 100 (#30, via BeatTracker, 31.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Fröhlicher Afro-Groove zum Feiern, ganz frisch in den Charts.",
+   "noteEn": "A cheerful afro groove made for celebrating, brand new in the charts.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#30, via BeatTracker, 31.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "BIEN NASTY",
+   "artist": "Deorro, Los Dutis, J. Cruze",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2027-01-01",
+   "source": "Beatport Latin Electronic Top 100 (#15, via BeatTracker, 31.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Deorro bringt frechen Latin-Bounce mit Los Dutis und J. Cruze.",
+   "noteEn": "Deorro brings cheeky Latin bounce alongside Los Dutis and J. Cruze.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#15, via BeatTracker, 31.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
+  {
+   "title": "MODO",
+   "artist": "Divolly & Markward, ELIŌ (AL)",
+   "genre": "afro-house",
+   "tier": "daily",
+   "dateAdded": "2027-01-01",
+   "source": "Beatport Afro House Top 100 (#29, via BeatTracker, 31.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100",
+   "note": "Divolly & Markward mit neuem treibendem Afro-Groove, frisch in den Top 30.",
+   "noteEn": "Divolly & Markward deliver a fresh driving afro groove, new in the top thirty.",
+   "confirmations": [
+    {
+     "source": "Beatport Afro House Top 100 (#29, via BeatTracker, 31.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/afro-house/89/top-100"
+    }
+   ]
+  },
+  {
+   "title": "La Fiesta (Planeta Sarra Sarra)",
+   "artist": "John W",
+   "genre": "latin-house",
+   "tier": "daily",
+   "dateAdded": "2027-01-01",
+   "source": "Beatport Latin Electronic Top 100 (#23, via BeatTracker, 31.12.)",
+   "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100",
+   "note": "Verspielter Latin-Banger mit eingängigem Sarra-Sarra-Ruf.",
+   "noteEn": "A playful Latin banger with a catchy Sarra Sarra chant.",
+   "confirmations": [
+    {
+     "source": "Beatport Latin Electronic Top 100 (#23, via BeatTracker, 31.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/latin-electronic/111/top-100"
+    }
+   ]
+  },
   {
    "title": "Positions",
    "artist": "Adam Port, Stryv, Malachiii",
