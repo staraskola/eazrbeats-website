@@ -1,6 +1,57 @@
 {
- "exported": "2026-12-31",
+ "exported": "2027-01-01",
  "tracks": [
+  {
+   "title": "Azadi (feat. NAVA)",
+   "artist": "Charlotte de Witte, NAVA",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2027-01-01",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#8)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Persische Stimme über KNTXT-Druck, dunkel und hymnisch.",
+   "noteEn": "Haunting Persian vocal over pure KNTXT pressure.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#8, via BeatTracker, 31.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Nonidentity",
+   "artist": "ANNĒ",
+   "genre": "raw-deep-hypnotic",
+   "tier": "daily",
+   "dateAdded": "2027-01-01",
+   "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#30)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100",
+   "note": "Rollender Mutual-Rytm-Loop, der einen langsam reinzieht.",
+   "noteEn": "Rolling Mutual Rytm loop that pulls you under slowly.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Raw / Deep / Hypnotic) Top 100 (#30, +22, via BeatTracker, 31.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-raw-deep-hypnotic/92/top-100"
+    }
+   ]
+  },
+  {
+   "title": "Droga",
+   "artist": "Vasco UG",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2027-01-01",
+   "source": "Beatport Techno (Peak Time / Driving) Hype (#2)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/hype-100",
+   "note": "Frischer Peak-Time-Treiber mit stumpfem Kick und Sog.",
+   "noteEn": "Fresh peak-time driver, blunt kick and serious pull.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Hype (#2, via BeatTracker, 31.12.)",
+     "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/hype-100"
+    }
+   ]
+  },
   {
    "title": "The Portal (Techno Version)",
    "artist": "Charlotte de Witte, Avalon, GMS",
