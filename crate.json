@@ -1,6 +1,40 @@
 {
- "exported": "2027-01-01",
+ "exported": "2027-01-02",
  "tracks": [
+  {
+   "title": "Back To Disco",
+   "artist": "Hector Couto, Andrew Azara",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2027-01-02",
+   "source": "Beatport House Top 100 (#27, via BeatTracker, 01.01.)",
+   "sourceUrl": "https://beattracker.com/categories/house/5",
+   "note": "Disco-Sample trifft treibenden House-Groove, frisch in den Top 30.",
+   "noteEn": "A disco sample meets a driving house groove, fresh in the top 30.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#27, via BeatTracker, 01.01.)",
+     "sourceUrl": "https://beattracker.com/categories/house/5"
+    }
+   ]
+  },
+  {
+   "title": "The Weekend (Extended Vocal Mix)",
+   "artist": "Michael Gray",
+   "genre": "house",
+   "tier": "daily",
+   "dateAdded": "2027-01-02",
+   "source": "Beatport House Top 100 (#28, via BeatTracker, 01.01.)",
+   "sourceUrl": "https://beattracker.com/categories/house/5",
+   "note": "House-Klassiker von Michael Gray, frisch wieder in den Top 30.",
+   "noteEn": "Michael Gray's house classic, freshly back in the top 30.",
+   "confirmations": [
+    {
+     "source": "Beatport House Top 100 (#28, via BeatTracker, 01.01.)",
+     "sourceUrl": "https://beattracker.com/categories/house/5"
+    }
+   ]
+  },
   {
    "title": "Leila",
    "artist": "Brenda",
