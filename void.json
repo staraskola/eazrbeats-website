@@ -1,6 +1,40 @@
 {
- "exported": "2027-01-01",
+ "exported": "2027-01-02",
  "tracks": [
+  {
+   "title": "Girls on the Floors",
+   "artist": "Paxtech",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2027-01-02",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#24)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Treibender Peak-Time-Roller, frisch vom 25.12. direkt in die Top 30.",
+   "noteEn": "Fresh driving peak-time roller, straight into the top 30.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#24, via BeatTracker 01.01.)",
+     "sourceUrl": "https://beattracker.com/categories/techno-peak-time-driving/6"
+    }
+   ]
+  },
+  {
+   "title": "Thorus",
+   "artist": "NoNameLeft",
+   "genre": "peak-time-driving",
+   "tier": "daily",
+   "dateAdded": "2027-01-02",
+   "source": "Beatport Techno (Peak Time / Driving) Top 100 (#25)",
+   "sourceUrl": "https://www.beatport.com/genre/techno-peak-time-driving/6/top-100",
+   "note": "Dunkler, harter Peak-Time-Stampfer für die Hauptzeit.",
+   "noteEn": "Dark, pounding peak-time weapon for prime time.",
+   "confirmations": [
+    {
+     "source": "Beatport Techno (Peak Time / Driving) Top 100 (#25, via BeatTracker 01.01.)",
+     "sourceUrl": "https://beattracker.com/categories/techno-peak-time-driving/6"
+    }
+   ]
+  },
   {
    "title": "Azadi (feat. NAVA)",
    "artist": "Charlotte de Witte, NAVA",
